@@ -80,7 +80,7 @@ flowchart LR
 ## Setup & Quickstart
 
 ### Prerequisites
-- Node.js 20+
+- Node.js 22+
 - Local `pokemon-showdown` checkout (referenced via `"pokemon-showdown": "file:./pokemon-showdown"`)
 
 ### 1. Clone & Install
