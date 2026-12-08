@@ -1,0 +1,59 @@
+Mawile @ Mawilite
+Ability: Intimidate
+Level: 50
+EVs: 252 HP / 252 Atk / 4 SpD
+Brave Nature
+- Play Rough
+- Rock Slide
+- Protect
+- Sucker Punch
+
+Venusaur @ Focus Sash
+Ability: Chlorophyll
+Level: 50
+EVs: 244 HP / 4 Def / 252 SpA / 4 SpD / 4 Spe
+Modest Nature
+- Earth Power
+- Sleep Powder
+- Sludge Bomb
+- Leaf Storm
+
+Charizard @ Assault Vest
+Ability: Solar Power
+Level: 50
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Heat Wave
+- Weather Ball
+- Protect
+- Hurricane
+
+Archaludon @ Power Herb
+Ability: Stamina
+Level: 50
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Steel Beam
+- Electro Shot
+- Protect
+- Dragon Pulse
+
+Pelipper @ Damp Rock
+Ability: Drizzle
+Level: 50
+EVs: 244 HP / 4 Def / 252 SpA / 4 SpD / 4 Spe
+Modest Nature
+- Hurricane
+- Weather Ball
+- Wide Guard
+- Tailwind
+
+Farigiraf @ Throat Spray
+Ability: Armor Tail
+Level: 50
+EVs: 244 HP / 4 Def / 252 SpA / 4 SpD / 4 Spe
+Modest Nature
+- Trick Room
+- Thunderbolt
+- Psychic
+- Hyper Voice

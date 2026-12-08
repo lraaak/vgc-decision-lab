@@ -1,0 +1,59 @@
+Charizard @ Charizardite Y
+Ability: Solar Power
+Level: 50
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Heat Wave
+- Weather Ball
+- Protect
+- Hurricane
+
+Staraptor @ Staraptite
+Ability: Intimidate
+Level: 50
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Brave Bird
+- Close Combat
+- Protect
+- Tailwind
+
+Espathra @ Psychic Seed
+Ability: Speed Boost
+Level: 50
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Protect
+- Hypnosis
+- Feather Dance
+- Lumina Crash
+
+Garchomp @ Focus Sash
+Ability: Rough Skin
+Level: 50
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Earthquake
+- Rock Slide
+- Dragon Claw
+- Stomping Tantrum
+
+Indeedee @ Assault Vest
+Ability: Inner Focus
+Level: 50
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Expanding Force
+- Mystical Fire
+- Protect
+- Gravity
+
+Kommo-o @ Sitrus Berry
+Ability: Bulletproof
+Level: 50
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Clanging Scales
+- Aura Sphere
+- Protect
+- Clangorous Soul

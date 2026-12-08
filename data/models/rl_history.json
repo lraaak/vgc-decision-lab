@@ -1,0 +1,106 @@
+[
+  {
+    "iteration": 1,
+    "timestamp": "2026-11-21T02:06:42.125Z",
+    "gamesGenerated": 200,
+    "simsPerTurn": 64,
+    "heuristicWeight": 0.35,
+    "vsChampionWinRate": 0.5,
+    "vsChampionElo": 0,
+    "promoted": false
+  },
+  {
+    "iteration": 2,
+    "timestamp": "2026-11-21T02:19:00.185Z",
+    "gamesGenerated": 200,
+    "simsPerTurn": 64,
+    "heuristicWeight": 0.35,
+    "vsChampionWinRate": 0.525,
+    "vsChampionElo": 17,
+    "promoted": false
+  },
+  {
+    "iteration": 3,
+    "timestamp": "2026-11-21T02:32:22.730Z",
+    "gamesGenerated": 200,
+    "simsPerTurn": 64,
+    "heuristicWeight": 0.35,
+    "vsChampionWinRate": 0.525,
+    "vsChampionElo": 17,
+    "promoted": false
+  },
+  {
+    "iteration": 4,
+    "timestamp": "2026-11-21T02:44:34.108Z",
+    "gamesGenerated": 200,
+    "simsPerTurn": 64,
+    "heuristicWeight": 0.35,
+    "vsChampionWinRate": 0.4,
+    "vsChampionElo": -70,
+    "promoted": false
+  },
+  {
+    "iteration": 5,
+    "timestamp": "2026-11-21T03:00:09.341Z",
+    "gamesGenerated": 200,
+    "simsPerTurn": 64,
+    "heuristicWeight": 0.35,
+    "vsChampionWinRate": 0.6,
+    "vsChampionElo": 70,
+    "promoted": true,
+    "vsHeuristicWinRate": 0.5,
+    "vsHeuristicElo": 0
+  },
+  {
+    "iteration": 6,
+    "timestamp": "2026-11-21T03:12:06.899Z",
+    "gamesGenerated": 200,
+    "simsPerTurn": 64,
+    "heuristicWeight": 0.25,
+    "vsChampionWinRate": 0.475,
+    "vsChampionElo": -17,
+    "promoted": false
+  },
+  {
+    "iteration": 7,
+    "timestamp": "2026-11-21T03:27:11.943Z",
+    "gamesGenerated": 200,
+    "simsPerTurn": 64,
+    "heuristicWeight": 0.25,
+    "vsChampionWinRate": 0.6,
+    "vsChampionElo": 70,
+    "promoted": true,
+    "vsHeuristicWinRate": 0.4625,
+    "vsHeuristicElo": -26
+  },
+  {
+    "iteration": 8,
+    "timestamp": "2026-11-21T03:39:29.192Z",
+    "gamesGenerated": 200,
+    "simsPerTurn": 64,
+    "heuristicWeight": 0.15,
+    "vsChampionWinRate": 0.475,
+    "vsChampionElo": -17,
+    "promoted": false
+  },
+  {
+    "iteration": 9,
+    "timestamp": "2026-11-21T03:52:04.887Z",
+    "gamesGenerated": 200,
+    "simsPerTurn": 64,
+    "heuristicWeight": 0.15,
+    "vsChampionWinRate": 0.5,
+    "vsChampionElo": 0,
+    "promoted": false
+  },
+  {
+    "iteration": 10,
+    "timestamp": "2026-11-21T04:04:38.853Z",
+    "gamesGenerated": 200,
+    "simsPerTurn": 64,
+    "heuristicWeight": 0.15,
+    "vsChampionWinRate": 0.5,
+    "vsChampionElo": 0,
+    "promoted": false
+  }
+]

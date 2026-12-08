@@ -1,0 +1,46 @@
+{
+  "name": "vgc-decision-lab",
+  "version": "1.0.0",
+  "description": "VGC Doubles Matchup Simulator & Decision Visualizer",
+  "main": "engine/src/cli.ts",
+  "scripts": {
+    "dev": "cd web && npm run dev",
+    "start": "cd web && npm run dev",
+    "sim": "tsx engine/src/cli.ts",
+    "sim:match": "tsx engine/src/cli.ts --p1 data/teams/team1.txt --p2 data/teams/team2.txt --out data/logs/match.json && cp data/logs/match.json web/public/match.json",
+    "sim:leads": "tsx engine/src/leads-cli.ts data/teams/team1.txt data/teams/team2.txt",
+    "sim:batch": "tsx engine/src/cli.ts --p1 data/teams/team1.txt --p2 data/teams/team2.txt --games 10",
+    "test": "npm run test:clone && npm run test:nash && npm run test:tactics && npm run test:mechanics && npm run test:calc && npm run test:ml",
+    "test:clone": "tsx engine/test/test-cloning.ts",
+    "test:nash": "tsx engine/test/test-nash-game.ts",
+    "test:tactics": "tsx engine/test/test-stat-drops-priority.ts",
+    "test:mechanics": "tsx engine/test/test-comprehensive-mechanics.ts",
+    "test:calc": "tsx engine/test/test-calc.ts",
+    "test:ml": "tsx engine/test/test-ml-pipeline.ts",
+    "ml:scrape": "tsx engine/src/ml/scraper.ts",
+    "ml:parse": "tsx engine/src/ml/parse-replays.ts",
+    "ml:meta-teams": "tsx engine/src/ml/extract-meta-teams.ts",
+    "ml:selfplay": "tsx engine/src/ml/selfplay.ts",
+    "ml:train": "tsx engine/src/ml/train.ts",
+    "ml:arena": "tsx engine/src/ml/arena.ts",
+    "ml:loop": "tsx engine/src/ml/loop.ts",
+    "rl:imitate": "tsx engine/src/ml/rl-imitate.ts",
+    "rl:selfplay": "tsx engine/src/ml/rl-selfplay.ts",
+    "rl:train": "tsx engine/src/ml/rl-train.ts",
+    "rl:loop": "tsx engine/src/ml/rl-loop.ts",
+    "build": "npm run build:engine && cd web && npm run build",
+    "build:engine": "tsc -p tsconfig.json",
+    "web:dev": "cd web && npm run dev",
+    "web:build": "cd web && npm run build"
+  },
+  "dependencies": {
+    "@smogon/calc": "^0.12.0",
+    "javascript-lp-solver": "^0.4.24",
+    "pokemon-showdown": "file:./pokemon-showdown"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}

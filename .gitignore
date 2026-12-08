@@ -1,0 +1,20 @@
+node_modules/
+dist/
+web/dist/
+web/node_modules/
+.DS_Store
+
+# Vendored Showdown engine (172 MB — cloned during setup, see README.md)
+pokemon-showdown/
+
+# Large regeneratable ML datasets, scraped replays & scratch logs
+data/datasets/*.jsonl
+data/datasets/shards_*/
+data/replays/
+data/logs/*.json
+!data/logs/match.json
+
+# Temporary / non-promoted RL training artifacts (keep Champion nnue_*.json & meta_priors.json)
+data/models/candidate_*.json
+data/models/*.tmp
+data/models/*.promote.*

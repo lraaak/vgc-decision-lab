@@ -1,0 +1,2791 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-21T01:26:54.673Z",
+  "replaysParsed": 602,
+  "formats": [
+    "gen9championsvgc2026regmc",
+    "gen9vgc2025regg",
+    "gen9vgc2025regh"
+  ],
+  "speciesLeadCounts": {
+    "Sneasler": 340,
+    "Floette-Eternal": 269,
+    "Kingambit": 101,
+    "Whimsicott": 114,
+    "Golisopod": 41,
+    "Basculegion-F": 14,
+    "Salamence": 160,
+    "Garchomp": 50,
+    "Incineroar": 206,
+    "Archaludon": 38,
+    "Pelipper": 89,
+    "Annihilape": 20,
+    "Slowbro": 2,
+    "Kommo-o": 20,
+    "Indeedee-F": 40,
+    "Blastoise": 7,
+    "Gengar": 30,
+    "Rillaboom": 78,
+    "Basculegion": 96,
+    "Dragonite": 36,
+    "Raichu": 41,
+    "Staraptor": 20,
+    "Grimmsnarl": 34,
+    "Pyroar": 13,
+    "Delphox": 37,
+    "Froslass": 43,
+    "Charizard": 48,
+    "Gholdengo": 42,
+    "Milotic": 33,
+    "Scovillain": 9,
+    "Baxcalibur": 6,
+    "Glimmora": 15,
+    "Tyranitar": 25,
+    "Lycanroc": 15,
+    "Rotom-Wash": 4,
+    "Dragapult": 3,
+    "Indeedee": 5,
+    "Metagross": 6,
+    "Sylveon": 6,
+    "Skarmory": 2,
+    "Politoed": 4,
+    "Overqwil": 1,
+    "Arcanine-Hisui": 6,
+    "Primarina": 8,
+    "Armarouge": 22,
+    "Gyarados": 1,
+    "Farigiraf": 26,
+    "Volcarona": 13,
+    "Persian-Alola": 1,
+    "Aegislash": 3,
+    "Manectric": 1,
+    "Blaziken": 5,
+    "Meganium": 1,
+    "Excadrill": 23,
+    "Hydreigon": 3,
+    "Scrafty": 4,
+    "Hippowdon": 2,
+    "Tsareena": 1,
+    "Pawmot": 1,
+    "Meowstic": 3,
+    "Goodra-Hisui": 7,
+    "Ninetales-Alola": 7,
+    "Venusaur": 2,
+    "Mamoswine": 1,
+    "Clefable": 1,
+    "Aerodactyl": 3,
+    "Weavile": 2,
+    "Sinistcha": 1,
+    "Camerupt": 1,
+    "Heliolisk": 2,
+    "Snorlax": 4,
+    "Banette": 1,
+    "Espathra": 3,
+    "Kleavor": 1,
+    "Maushold-Four": 1,
+    "Talonflame": 5,
+    "Starmie": 6,
+    "Vivillon-Pokeball": 1,
+    "Corviknight": 2,
+    "Swampert": 1,
+    "Ceruledge": 1,
+    "Gardevoir": 4,
+    "Abomasnow": 1,
+    "Meowstic-F": 1,
+    "Terapagos": 2,
+    "Magmar": 1,
+    "Kyogre": 3,
+    "Tornadus": 3,
+    "Roaring Moon": 4,
+    "Iron Valiant": 1,
+    "Calyrex-Shadow": 2,
+    "Amoonguss": 6,
+    "Weezing": 1,
+    "Dondozo": 1,
+    "Landorus": 2,
+    "Chandelure": 1,
+    "Ursaluna": 1,
+    "Smeargle": 1,
+    "Calyrex-Ice": 1,
+    "Ogerpon-Cornerstone": 1,
+    "Solosis": 2,
+    "Hariyama": 1,
+    "Flutter Mane": 1,
+    "Weezing-Galar": 1,
+    "Urshifu-Rapid-Strike": 1,
+    "Ursaluna-Bloodmoon": 4,
+    "Greninja": 2,
+    "Maushold": 2,
+    "Typhlosion-Hisui": 1,
+    "Torkoal": 1,
+    "Lilligant-Hisui": 1,
+    "Murkrow": 1,
+    "Electabuzz": 2,
+    "Bronzong": 2,
+    "Shiftry": 1,
+    "Orthworm": 1,
+    "Sableye": 1,
+    "Cramorant": 1,
+    "Gastrodon": 1
+  },
+  "pairLeadCounts": {
+    "Floette-Eternal+Sneasler": 89,
+    "Kingambit+Whimsicott": 35,
+    "Basculegion-F+Golisopod": 1,
+    "Floette-Eternal+Salamence": 6,
+    "Garchomp+Sneasler": 2,
+    "Floette-Eternal+Incineroar": 125,
+    "Archaludon+Pelipper": 24,
+    "Annihilape+Slowbro": 2,
+    "Indeedee-F+Kommo-o": 5,
+    "Incineroar+Salamence": 40,
+    "Blastoise+Gengar": 4,
+    "Rillaboom+Sneasler": 7,
+    "Basculegion+Pelipper": 10,
+    "Dragonite+Sneasler": 19,
+    "Kommo-o+Raichu": 2,
+    "Grimmsnarl+Staraptor": 2,
+    "Salamence+Sneasler": 76,
+    "Incineroar+Rillaboom": 2,
+    "Golisopod+Pelipper": 31,
+    "Basculegion+Whimsicott": 9,
+    "Pyroar+Whimsicott": 5,
+    "Salamence+Whimsicott": 7,
+    "Basculegion+Delphox": 10,
+    "Froslass+Sneasler": 31,
+    "Charizard+Whimsicott": 5,
+    "Sneasler+Whimsicott": 24,
+    "Basculegion+Sneasler": 27,
+    "Dragonite+Garchomp": 7,
+    "Charizard+Grimmsnarl": 16,
+    "Floette-Eternal+Rillaboom": 31,
+    "Gholdengo+Milotic": 15,
+    "Staraptor+Whimsicott": 3,
+    "Basculegion+Rillaboom": 4,
+    "Basculegion+Salamence": 14,
+    "Charizard+Garchomp": 12,
+    "Scovillain+Sneasler": 2,
+    "Baxcalibur+Raichu": 2,
+    "Glimmora+Kingambit": 2,
+    "Pyroar+Tyranitar": 1,
+    "Kingambit+Staraptor": 4,
+    "Lycanroc+Tyranitar": 14,
+    "Dragapult+Rotom-Wash": 1,
+    "Basculegion+Raichu": 4,
+    "Garchomp+Grimmsnarl": 6,
+    "Milotic+Raichu": 2,
+    "Glimmora+Indeedee": 1,
+    "Charizard+Metagross": 2,
+    "Blastoise+Whimsicott": 1,
+    "Kommo-o+Sneasler": 1,
+    "Delphox+Incineroar": 1,
+    "Delphox+Kingambit": 11,
+    "Indeedee-F+Pyroar": 3,
+    "Charizard+Sylveon": 2,
+    "Archaludon+Grimmsnarl": 3,
+    "Milotic+Skarmory": 2,
+    "Kingambit+Sneasler": 18,
+    "Overqwil+Politoed": 1,
+    "Arcanine-Hisui+Primarina": 1,
+    "Kommo-o+Whimsicott": 4,
+    "Glimmora+Whimsicott": 4,
+    "Floette-Eternal+Whimsicott": 9,
+    "Armarouge+Indeedee-F": 12,
+    "Basculegion+Gyarados": 1,
+    "Farigiraf+Incineroar": 9,
+    "Armarouge+Kingambit": 4,
+    "Garchomp+Raichu": 2,
+    "Incineroar+Sneasler": 4,
+    "Froslass+Kingambit": 5,
+    "Dragapult+Scovillain": 1,
+    "Raichu+Sneasler": 2,
+    "Basculegion+Golisopod": 2,
+    "Basculegion-F+Pelipper": 7,
+    "Archaludon+Charizard": 1,
+    "Glimmora+Sneasler": 1,
+    "Gengar+Rillaboom": 6,
+    "Floette-Eternal+Volcarona": 1,
+    "Armarouge+Garchomp": 2,
+    "Basculegion+Scovillain": 1,
+    "Garchomp+Kingambit": 1,
+    "Garchomp+Persian-Alola": 1,
+    "Aegislash+Charizard": 1,
+    "Arcanine-Hisui+Raichu": 3,
+    "Gholdengo+Raichu": 9,
+    "Gengar+Incineroar": 6,
+    "Salamence+Volcarona": 1,
+    "Kingambit+Salamence": 3,
+    "Manectric+Scovillain": 1,
+    "Arcanine-Hisui+Staraptor": 1,
+    "Primarina+Rillaboom": 1,
+    "Annihilape+Blaziken": 4,
+    "Garchomp+Whimsicott": 4,
+    "Farigiraf+Rillaboom": 4,
+    "Primarina+Staraptor": 1,
+    "Kommo-o+Tyranitar": 1,
+    "Gholdengo+Meganium": 1,
+    "Farigiraf+Grimmsnarl": 1,
+    "Excadrill+Tyranitar": 9,
+    "Glimmora+Hydreigon": 1,
+    "Kommo-o+Pyroar": 4,
+    "Farigiraf+Sylveon": 2,
+    "Hydreigon+Scrafty": 1,
+    "Glimmora+Scrafty": 1,
+    "Rillaboom+Volcarona": 2,
+    "Baxcalibur+Blaziken": 1,
+    "Excadrill+Staraptor": 2,
+    "Incineroar+Milotic": 3,
+    "Hippowdon+Incineroar": 1,
+    "Salamence+Scovillain": 1,
+    "Incineroar+Tsareena": 1,
+    "Gengar+Pawmot": 1,
+    "Rotom-Wash+Sneasler": 1,
+    "Farigiraf+Golisopod": 1,
+    "Milotic+Sneasler": 1,
+    "Milotic+Staraptor": 7,
+    "Froslass+Garchomp": 2,
+    "Archaludon+Meowstic": 3,
+    "Rotom-Wash+Salamence": 1,
+    "Goodra-Hisui+Ninetales-Alola": 6,
+    "Kingambit+Ninetales-Alola": 1,
+    "Kingambit+Rotom-Wash": 1,
+    "Charizard+Farigiraf": 2,
+    "Aegislash+Scrafty": 1,
+    "Kommo-o+Lycanroc": 1,
+    "Glimmora+Rillaboom": 1,
+    "Basculegion+Kingambit": 3,
+    "Archaludon+Gengar": 2,
+    "Incineroar+Kommo-o": 2,
+    "Goodra-Hisui+Salamence": 1,
+    "Kingambit+Scovillain": 1,
+    "Golisopod+Sneasler": 5,
+    "Aegislash+Glimmora": 1,
+    "Annihilape+Baxcalibur": 1,
+    "Charizard+Venusaur": 2,
+    "Indeedee-F+Scovillain": 1,
+    "Farigiraf+Mamoswine": 1,
+    "Gengar+Hippowdon": 1,
+    "Clefable+Excadrill": 1,
+    "Indeedee-F+Kingambit": 1,
+    "Gengar+Scrafty": 1,
+    "Aerodactyl+Sneasler": 1,
+    "Basculegion+Gholdengo": 1,
+    "Charizard+Kingambit": 2,
+    "Dragonite+Gengar": 1,
+    "Farigiraf+Kingambit": 1,
+    "Garchomp+Weavile": 1,
+    "Excadrill+Sinistcha": 1,
+    "Delphox+Sneasler": 7,
+    "Metagross+Milotic": 1,
+    "Pelipper+Sneasler": 6,
+    "Basculegion+Incineroar": 3,
+    "Kingambit+Primarina": 2,
+    "Primarina+Raichu": 2,
+    "Rillaboom+Salamence": 8,
+    "Camerupt+Farigiraf": 1,
+    "Armarouge+Raichu": 2,
+    "Garchomp+Heliolisk": 1,
+    "Excadrill+Gholdengo": 10,
+    "Gengar+Snorlax": 3,
+    "Indeedee-F+Sneasler": 6,
+    "Dragonite+Pelipper": 1,
+    "Garchomp+Pelipper": 6,
+    "Annihilape+Weavile": 1,
+    "Rillaboom+Snorlax": 1,
+    "Baxcalibur+Incineroar": 2,
+    "Charizard+Heliolisk": 1,
+    "Incineroar+Volcarona": 1,
+    "Banette+Sneasler": 1,
+    "Golisopod+Grimmsnarl": 1,
+    "Delphox+Floette-Eternal": 2,
+    "Raichu+Volcarona": 5,
+    "Raichu+Rillaboom": 2,
+    "Espathra+Indeedee": 2,
+    "Kingambit+Rillaboom": 1,
+    "Delphox+Dragonite": 1,
+    "Kleavor+Whimsicott": 1,
+    "Basculegion+Froslass": 2,
+    "Gholdengo+Salamence": 1,
+    "Froslass+Rillaboom": 1,
+    "Grimmsnarl+Maushold-Four": 1,
+    "Delphox+Whimsicott": 2,
+    "Delphox+Garchomp": 1,
+    "Basculegion-F+Sneasler": 1,
+    "Glimmora+Talonflame": 1,
+    "Basculegion+Volcarona": 1,
+    "Hydreigon+Sneasler": 1,
+    "Basculegion-F+Kingambit": 1,
+    "Basculegion-F+Raichu": 3,
+    "Grimmsnarl+Scovillain": 1,
+    "Sneasler+Sylveon": 1,
+    "Froslass+Incineroar": 1,
+    "Aerodactyl+Charizard": 2,
+    "Indeedee-F+Starmie": 4,
+    "Gengar+Vivillon-Pokeball": 1,
+    "Armarouge+Sneasler": 1,
+    "Floette-Eternal+Garchomp": 1,
+    "Blastoise+Indeedee-F": 1,
+    "Pelipper+Starmie": 2,
+    "Gengar+Indeedee-F": 1,
+    "Delphox+Rillaboom": 1,
+    "Espathra+Politoed": 1,
+    "Farigiraf+Floette-Eternal": 1,
+    "Corviknight+Indeedee": 2,
+    "Gengar+Sneasler": 2,
+    "Basculegion+Talonflame": 1,
+    "Annihilape+Dragapult": 1,
+    "Archaludon+Politoed": 1,
+    "Floette-Eternal+Kingambit": 2,
+    "Froslass+Glimmora": 1,
+    "Metagross+Pelipper": 1,
+    "Blastoise+Rillaboom": 1,
+    "Swampert+Volcarona": 1,
+    "Incineroar+Kingambit": 1,
+    "Gengar+Kingambit": 1,
+    "Basculegion+Floette-Eternal": 2,
+    "Ceruledge+Dragonite": 1,
+    "Gardevoir+Indeedee-F": 3,
+    "Raichu+Sylveon": 1,
+    "Archaludon+Sneasler": 1,
+    "Pelipper+Salamence": 1,
+    "Gardevoir+Sneasler": 1,
+    "Dragonite+Rillaboom": 1,
+    "Abomasnow+Armarouge": 1,
+    "Gholdengo+Meowstic-F": 1,
+    "Milotic+Volcarona": 1,
+    "Metagross+Politoed": 1,
+    "Farigiraf+Indeedee-F": 1,
+    "Grimmsnarl+Metagross": 1,
+    "Farigiraf+Talonflame": 1,
+    "Grimmsnarl+Incineroar": 1,
+    "Magmar+Terapagos": 1,
+    "Kyogre+Tornadus": 2,
+    "Annihilape+Roaring Moon": 2,
+    "Calyrex-Shadow+Iron Valiant": 1,
+    "Amoonguss+Annihilape": 3,
+    "Amoonguss+Incineroar": 1,
+    "Dondozo+Weezing": 1,
+    "Landorus+Roaring Moon": 1,
+    "Kyogre+Whimsicott": 1,
+    "Chandelure+Ursaluna": 1,
+    "Annihilape+Landorus": 1,
+    "Calyrex-Ice+Smeargle": 1,
+    "Incineroar+Ogerpon-Cornerstone": 1,
+    "Annihilape+Solosis": 1,
+    "Amoonguss+Grimmsnarl": 1,
+    "Hariyama+Solosis": 1,
+    "Rillaboom+Terapagos": 1,
+    "Amoonguss+Roaring Moon": 1,
+    "Flutter Mane+Tornadus": 1,
+    "Calyrex-Shadow+Farigiraf": 1,
+    "Rillaboom+Weezing-Galar": 1,
+    "Rillaboom+Urshifu-Rapid-Strike": 1,
+    "Indeedee-F+Ursaluna-Bloodmoon": 1,
+    "Annihilape+Greninja": 1,
+    "Dragonite+Ursaluna-Bloodmoon": 1,
+    "Archaludon+Dragonite": 1,
+    "Archaludon+Greninja": 1,
+    "Gholdengo+Maushold": 1,
+    "Annihilape+Maushold": 1,
+    "Gholdengo+Ursaluna-Bloodmoon": 1,
+    "Dragonite+Talonflame": 1,
+    "Annihilape+Typhlosion-Hisui": 1,
+    "Gholdengo+Rillaboom": 1,
+    "Lilligant-Hisui+Torkoal": 1,
+    "Garchomp+Murkrow": 1,
+    "Electabuzz+Primarina": 1,
+    "Delphox+Indeedee-F": 1,
+    "Arcanine-Hisui+Bronzong": 1,
+    "Shiftry+Sneasler": 1,
+    "Gholdengo+Glimmora": 1,
+    "Incineroar+Orthworm": 1,
+    "Annihilape+Basculegion-F": 1,
+    "Bronzong+Dragonite": 1,
+    "Talonflame+Ursaluna-Bloodmoon": 1,
+    "Milotic+Sableye": 1,
+    "Archaludon+Electabuzz": 1,
+    "Basculegion+Dragonite": 1,
+    "Cramorant+Gastrodon": 1
+  },
+  "backGivenLead": {
+    "Floette-Eternal+Sneasler": {
+      "Basculegion": 54,
+      "Salamence": 23,
+      "Incineroar": 52,
+      "Floette-Mega": 10,
+      "Rillaboom": 29,
+      "Sinistcha": 1,
+      "Kingambit": 2,
+      "Pelipper": 1,
+      "Indeedee-F": 1
+    },
+    "Kingambit+Whimsicott": {
+      "Salamence": 35,
+      "Salamence-Mega": 8,
+      "Sneasler": 20,
+      "Basculegion": 6
+    },
+    "Basculegion-F+Golisopod": {
+      "Pelipper": 1,
+      "Archaludon": 1
+    },
+    "Floette-Eternal+Salamence": {
+      "Incineroar": 2,
+      "Basculegion": 6,
+      "Whimsicott": 1,
+      "Sneasler": 1,
+      "Rillaboom": 2
+    },
+    "Garchomp+Sneasler": {
+      "Sylveon": 1,
+      "Farigiraf": 1,
+      "Garchomp-Mega-Z": 1,
+      "Golisopod": 1,
+      "Archaludon": 1
+    },
+    "Floette-Eternal+Incineroar": {
+      "Rillaboom": 105,
+      "Salamence": 66,
+      "Delphox": 2,
+      "Garchomp": 1,
+      "Basculegion": 43,
+      "Floette-Mega": 20,
+      "Sneasler": 14,
+      "Farigiraf": 2,
+      "Kingambit": 3,
+      "Beedrill": 1,
+      "Raichu": 1,
+      "Sinistcha": 1,
+      "Salamence-Mega": 2,
+      "Delphox-Mega": 1
+    },
+    "Archaludon+Pelipper": {
+      "Golisopod": 1,
+      "Garchomp": 1,
+      "Gholdengo": 1,
+      "Staraptor": 1,
+      "Mawile": 14,
+      "Farigiraf": 19,
+      "Venusaur": 1,
+      "Mawile-Mega": 1,
+      "Meganium": 1,
+      "Incineroar": 1,
+      "Basculegion": 1
+    },
+    "Annihilape+Slowbro": {
+      "Kingambit": 2,
+      "Drampa": 2,
+      "Slowbro-Mega": 1
+    },
+    "Indeedee-F+Kommo-o": {
+      "Tyranitar": 4,
+      "Pyroar": 4,
+      "Pyroar-Mega": 1
+    },
+    "Incineroar+Salamence": {
+      "Basculegion": 37,
+      "Sneasler": 23,
+      "Salamence-Mega": 11,
+      "Rillaboom": 13,
+      "Floette-Eternal": 2
+    },
+    "Blastoise+Gengar": {
+      "Rillaboom": 1,
+      "Pelipper": 3,
+      "Archaludon": 1,
+      "Blastoise-Mega": 1
+    },
+    "Rillaboom+Sneasler": {
+      "Basculegion": 6,
+      "Floette-Eternal": 1,
+      "Kingambit": 2,
+      "Salamence": 5,
+      "Salamence-Mega": 1
+    },
+    "Basculegion+Pelipper": {
+      "Floette-Eternal": 3,
+      "Archaludon": 7,
+      "Sneasler": 5,
+      "Golisopod": 3,
+      "Golisopod-Mega": 1,
+      "Floette-Mega": 1,
+      "Dragonite": 2,
+      "Dragonite-Mega": 1
+    },
+    "Dragonite+Sneasler": {
+      "Basculegion": 18,
+      "Kingambit": 11,
+      "Rillaboom": 4,
+      "Dragonite-Mega": 3,
+      "Incineroar": 2,
+      "Garchomp": 1,
+      "Delphox": 2
+    },
+    "Kommo-o+Raichu": {
+      "Incineroar": 1,
+      "Raichu-Mega-Y": 1,
+      "Rillaboom": 1,
+      "Indeedee-F": 1,
+      "Sneasler": 1
+    },
+    "Grimmsnarl+Staraptor": {
+      "Sinistcha": 2,
+      "Pelipper": 2
+    },
+    "Salamence+Sneasler": {
+      "Basculegion": 60,
+      "Floette-Eternal": 11,
+      "Salamence-Mega": 13,
+      "Incineroar": 38,
+      "Kingambit": 13,
+      "Rillaboom": 17,
+      "Indeedee-F": 1,
+      "Hatterene": 1,
+      "Volcarona": 2,
+      "Lycanroc-Dusk": 1
+    },
+    "Incineroar+Rillaboom": {
+      "Dragonite": 1,
+      "Sneasler": 1,
+      "Floette-Eternal": 1,
+      "Basculegion": 1
+    },
+    "Golisopod+Pelipper": {
+      "Basculegion-F": 23,
+      "Sneasler": 6,
+      "Archaludon": 25,
+      "Golisopod-Mega": 4,
+      "Charizard": 1,
+      "Basculegion": 1,
+      "Annihilape": 2,
+      "Grimmsnarl": 1
+    },
+    "Basculegion+Whimsicott": {
+      "Sneasler": 1,
+      "Floette-Eternal": 7,
+      "Kingambit": 4,
+      "Garchomp": 1,
+      "Charizard": 1
+    },
+    "Pyroar+Whimsicott": {
+      "Indeedee-F": 2,
+      "Kommo-o": 2,
+      "Lycanroc": 3,
+      "Tyranitar": 3
+    },
+    "Salamence+Whimsicott": {
+      "Floette-Eternal": 6,
+      "Basculegion": 5,
+      "Sneasler": 2
+    },
+    "Basculegion+Delphox": {
+      "Kingambit": 5,
+      "Sneasler": 9,
+      "Dragonite": 2,
+      "Delphox-Mega": 4,
+      "Garchomp": 4
+    },
+    "Froslass+Sneasler": {
+      "Kingambit": 25,
+      "Basculegion": 14,
+      "Garchomp": 5,
+      "Charizard": 1,
+      "Froslass-Mega": 12,
+      "Rillaboom": 7,
+      "Arcanine-Hisui": 3,
+      "Dragonite": 1
+    },
+    "Charizard+Whimsicott": {
+      "Sneasler": 2,
+      "Kingambit": 2,
+      "Charizard-Mega-Y": 1,
+      "Garchomp": 3,
+      "Glimmora": 1,
+      "Indeedee-F": 1,
+      "Sylveon": 1
+    },
+    "Sneasler+Whimsicott": {
+      "Basculegion": 11,
+      "Salamence": 2,
+      "Floette-Eternal": 21,
+      "Kingambit": 10,
+      "Floette-Mega": 2
+    },
+    "Basculegion+Sneasler": {
+      "Kingambit": 7,
+      "Salamence": 15,
+      "Whimsicott": 2,
+      "Rillaboom": 12,
+      "Incineroar": 3,
+      "Dragonite": 2,
+      "Floette-Eternal": 11,
+      "Floette-Mega": 4,
+      "Pelipper": 1,
+      "Archaludon": 1,
+      "Salamence-Mega": 1
+    },
+    "Dragonite+Garchomp": {
+      "Sneasler": 6,
+      "Delphox": 4,
+      "Basculegion": 2,
+      "Arcanine-Hisui": 1,
+      "Dragonite-Mega": 1,
+      "Kingambit": 1
+    },
+    "Charizard+Grimmsnarl": {
+      "Archaludon": 15,
+      "Pelipper": 15,
+      "Charizard-Mega-Y": 5,
+      "Politoed": 1,
+      "Garchomp": 1
+    },
+    "Floette-Eternal+Rillaboom": {
+      "Basculegion": 25,
+      "Incineroar": 16,
+      "Floette-Mega": 8,
+      "Sneasler": 15,
+      "Kingambit": 3,
+      "Salamence": 1
+    },
+    "Gholdengo+Milotic": {
+      "Ceruledge": 2,
+      "Staraptor": 10,
+      "Excadrill": 6,
+      "Rillaboom": 3,
+      "Raichu": 1,
+      "Sinistcha": 1,
+      "Salamence": 3,
+      "Arcanine-Hisui": 2,
+      "Tyranitar": 1
+    },
+    "Staraptor+Whimsicott": {
+      "Garchomp": 1,
+      "Kingambit": 3,
+      "Glimmora": 1,
+      "Indeedee": 1
+    },
+    "Basculegion+Rillaboom": {
+      "Sneasler": 3,
+      "Dragonite": 1,
+      "Salamence": 1,
+      "Raichu": 1,
+      "Volcarona": 1,
+      "Floette-Eternal": 1
+    },
+    "Basculegion+Salamence": {
+      "Sneasler": 6,
+      "Incineroar": 9,
+      "Salamence-Mega": 6,
+      "Floette-Eternal": 2,
+      "Kingambit": 3,
+      "Charizard": 1,
+      "Rillaboom": 6
+    },
+    "Charizard+Garchomp": {
+      "Sylveon": 1,
+      "Aerodactyl": 1,
+      "Charizard-Mega-Y": 3,
+      "Venusaur": 2,
+      "Incineroar": 2,
+      "Farigiraf": 2,
+      "Archaludon": 6,
+      "Golisopod": 1,
+      "Espathra": 1,
+      "Indeedee": 1,
+      "Kingambit": 2,
+      "Pelipper": 5
+    },
+    "Scovillain+Sneasler": {
+      "Kingambit": 1,
+      "Rotom-Wash": 2,
+      "Salamence": 1
+    },
+    "Baxcalibur+Raichu": {
+      "Whimsicott": 2,
+      "Raichu-Mega-X": 1,
+      "Farigiraf": 1
+    },
+    "Glimmora+Kingambit": {
+      "Houndstone": 2,
+      "Hippowdon": 2
+    },
+    "Pyroar+Tyranitar": {
+      "Lycanroc": 1,
+      "Whimsicott": 1
+    },
+    "Kingambit+Staraptor": {
+      "Basculegion": 4,
+      "Armarouge": 1,
+      "Indeedee-F": 2,
+      "Staraptor-Mega": 1
+    },
+    "Lycanroc+Tyranitar": {
+      "Whimsicott": 3,
+      "Pyroar": 13,
+      "Indeedee-F": 9,
+      "Kommo-o": 1
+    },
+    "Dragapult+Rotom-Wash": {
+      "Kingambit": 1,
+      "Sneasler": 1
+    },
+    "Basculegion+Raichu": {
+      "Indeedee-F": 2,
+      "Armarouge": 2,
+      "Rillaboom": 2,
+      "Sneasler": 1,
+      "Baxcalibur": 1,
+      "Raichu-Mega-Y": 1
+    },
+    "Garchomp+Grimmsnarl": {
+      "Golisopod": 2,
+      "Pelipper": 6,
+      "Archaludon": 3,
+      "Garchomp-Mega-Z": 1,
+      "Farigiraf": 1
+    },
+    "Milotic+Raichu": {
+      "Rillaboom": 2,
+      "Ceruledge": 1,
+      "Gholdengo": 1
+    },
+    "Glimmora+Indeedee": {
+      "Garchomp": 1
+    },
+    "Charizard+Metagross": {
+      "Pelipper": 1,
+      "Metagross-Mega": 1,
+      "Archaludon": 2,
+      "Garchomp": 1,
+      "Charizard-Mega-Y": 1
+    },
+    "Blastoise+Whimsicott": {
+      "Farigiraf": 1,
+      "Raichu": 1
+    },
+    "Kommo-o+Sneasler": {
+      "Raichu": 1,
+      "Indeedee-F": 1
+    },
+    "Delphox+Incineroar": {
+      "Sinistcha": 1,
+      "Garchomp": 1
+    },
+    "Delphox+Kingambit": {
+      "Sneasler": 7,
+      "Garchomp": 3,
+      "Dragonite": 4,
+      "Whimsicott": 2,
+      "Delphox-Mega": 1,
+      "Staraptor": 2,
+      "Basculegion": 1,
+      "Sinistcha-Masterpiece": 1,
+      "Incineroar": 1
+    },
+    "Indeedee-F+Pyroar": {
+      "Lycanroc": 3,
+      "Tyranitar": 3,
+      "Pyroar-Mega": 1
+    },
+    "Charizard+Sylveon": {
+      "Garchomp": 1,
+      "Venusaur": 1,
+      "Incineroar": 1,
+      "Farigiraf": 1,
+      "Charizard-Mega-Y": 1
+    },
+    "Archaludon+Grimmsnarl": {
+      "Golisopod": 1,
+      "Pelipper": 2,
+      "Raichu": 2,
+      "Politoed": 1
+    },
+    "Milotic+Skarmory": {
+      "Rillaboom": 2,
+      "Ceruledge": 2
+    },
+    "Kingambit+Sneasler": {
+      "Basculegion": 9,
+      "Salamence": 11,
+      "Sinistcha": 2,
+      "Floette-Eternal": 1,
+      "Rotom-Wash": 2,
+      "Dragapult": 1,
+      "Delphox": 2,
+      "Dragonite": 1,
+      "Garchomp": 2,
+      "Rillaboom": 3,
+      "Salamence-Mega": 1
+    },
+    "Overqwil+Politoed": {
+      "Farigiraf": 1,
+      "Golisopod": 1
+    },
+    "Arcanine-Hisui+Primarina": {
+      "Rillaboom": 1
+    },
+    "Kommo-o+Whimsicott": {
+      "Pyroar": 2,
+      "Lycanroc": 2
+    },
+    "Glimmora+Whimsicott": {
+      "Charizard": 2,
+      "Garchomp": 2,
+      "Floette-Eternal": 1,
+      "Gholdengo": 2,
+      "Staraptor": 1
+    },
+    "Floette-Eternal+Whimsicott": {
+      "Basculegion": 2,
+      "Sneasler": 9,
+      "Kingambit": 6,
+      "Floette-Mega": 2
+    },
+    "Armarouge+Indeedee-F": {
+      "Sneasler": 12,
+      "Floette-Eternal": 8,
+      "Salamence": 4,
+      "Floette-Mega": 1,
+      "Salamence-Mega": 1
+    },
+    "Basculegion+Gyarados": {
+      "Baxcalibur": 1,
+      "Gholdengo": 1
+    },
+    "Farigiraf+Incineroar": {
+      "Golisopod": 1,
+      "Camerupt": 4,
+      "Rillaboom": 1,
+      "Camerupt-Mega": 2,
+      "Sylveon": 3,
+      "Charizard": 2,
+      "Garchomp": 3,
+      "Tyranitar": 1
+    },
+    "Armarouge+Kingambit": {
+      "Indeedee-F": 4,
+      "Raichu": 4
+    },
+    "Garchomp+Raichu": {
+      "Gholdengo": 2,
+      "Incineroar": 1
+    },
+    "Incineroar+Sneasler": {
+      "Dragonite": 2,
+      "Basculegion": 4,
+      "Floette-Eternal": 2
+    },
+    "Froslass+Kingambit": {
+      "Lycanroc-Dusk": 1,
+      "Basculegion": 1,
+      "Whimsicott": 1,
+      "Garchomp": 3,
+      "Froslass-Mega": 2,
+      "Sneasler": 1,
+      "Rotom-Frost": 1
+    },
+    "Dragapult+Scovillain": {
+      "Rotom-Wash": 1,
+      "Kingambit": 1
+    },
+    "Raichu+Sneasler": {
+      "Basculegion-F": 1,
+      "Archaludon": 1,
+      "Volcarona": 1,
+      "Basculegion": 1
+    },
+    "Basculegion+Golisopod": {
+      "Archaludon": 1,
+      "Charizard": 1,
+      "Incineroar": 1,
+      "Rillaboom": 1
+    },
+    "Basculegion-F+Pelipper": {
+      "Golisopod": 6,
+      "Archaludon": 5,
+      "Sneasler": 3,
+      "Golisopod-Mega": 1
+    },
+    "Archaludon+Charizard": {
+      "Garchomp": 1,
+      "Pelipper": 1
+    },
+    "Glimmora+Sneasler": {
+      "Basculegion": 1,
+      "Glimmora-Mega": 1,
+      "Pelipper": 1
+    },
+    "Gengar+Rillaboom": {
+      "Hippowdon": 2,
+      "Sneasler": 1,
+      "Incineroar": 4,
+      "Gengar-Mega": 4,
+      "Farigiraf": 1,
+      "Snorlax": 2,
+      "Scrafty": 1
+    },
+    "Floette-Eternal+Volcarona": {
+      "Sneasler": 1,
+      "Kingambit": 1
+    },
+    "Armarouge+Garchomp": {
+      "Glimmora": 2,
+      "Rillaboom": 2
+    },
+    "Basculegion+Scovillain": {
+      "Kingambit": 1,
+      "Sneasler": 1,
+      "Scovillain-Mega": 1
+    },
+    "Garchomp+Kingambit": {
+      "Dragonite": 1,
+      "Basculegion": 1
+    },
+    "Garchomp+Persian-Alola": {
+      "Ceruledge": 1,
+      "Rillaboom": 1
+    },
+    "Aegislash+Charizard": {
+      "Whimsicott": 1,
+      "Glimmora": 1
+    },
+    "Arcanine-Hisui+Raichu": {
+      "Gholdengo": 2,
+      "Rillaboom": 3,
+      "Primarina": 1
+    },
+    "Gholdengo+Raichu": {
+      "Arcanine-Hisui": 9,
+      "Rillaboom": 7,
+      "Staraptor": 2
+    },
+    "Gengar+Incineroar": {
+      "Rillaboom": 5,
+      "Gengar-Mega": 4,
+      "Primarina": 1,
+      "Sneasler": 2,
+      "Kingambit": 1,
+      "Scrafty": 1,
+      "Snorlax": 1
+    },
+    "Salamence+Volcarona": {
+      "Excadrill": 1,
+      "Salamence-Mega": 1,
+      "Rillaboom": 1
+    },
+    "Kingambit+Salamence": {
+      "Basculegion": 2,
+      "Charizard": 1,
+      "Salamence-Mega": 1,
+      "Rotom-Wash": 1,
+      "Sneasler": 2
+    },
+    "Manectric+Scovillain": {
+      "Torkoal": 1
+    },
+    "Arcanine-Hisui+Staraptor": {},
+    "Primarina+Rillaboom": {
+      "Staraptor": 1,
+      "Arcanine-Hisui": 1
+    },
+    "Annihilape+Blaziken": {
+      "Sinistcha": 3,
+      "Golisopod": 4,
+      "Pelipper": 1
+    },
+    "Garchomp+Whimsicott": {
+      "Kingambit": 1,
+      "Glimmora": 2,
+      "Charizard": 2,
+      "Basculegion": 1,
+      "Scrafty": 1
+    },
+    "Farigiraf+Rillaboom": {
+      "Incineroar": 2,
+      "Camerupt": 3,
+      "Salamence": 1,
+      "Sneasler": 1,
+      "Primarina": 1
+    },
+    "Primarina+Staraptor": {
+      "Arcanine-Hisui": 1,
+      "Raichu": 1
+    },
+    "Kommo-o+Tyranitar": {
+      "Indeedee-F": 1,
+      "Pyroar": 1
+    },
+    "Gholdengo+Meganium": {
+      "Basculegion": 1,
+      "Meganium-Mega": 1,
+      "Garchomp": 1
+    },
+    "Farigiraf+Grimmsnarl": {
+      "Golisopod": 1,
+      "Politoed": 1
+    },
+    "Excadrill+Tyranitar": {
+      "Gholdengo": 9,
+      "Milotic": 9,
+      "Tyranitar-Mega": 1
+    },
+    "Glimmora+Hydreigon": {
+      "Scrafty": 1,
+      "Rillaboom": 1
+    },
+    "Kommo-o+Pyroar": {
+      "Tyranitar": 2,
+      "Pyroar-Mega": 2,
+      "Indeedee-F": 4,
+      "Lycanroc": 2
+    },
+    "Farigiraf+Sylveon": {
+      "Incineroar": 2,
+      "Golisopod": 1
+    },
+    "Hydreigon+Scrafty": {
+      "Rillaboom": 1,
+      "Glimmora": 1
+    },
+    "Glimmora+Scrafty": {
+      "Garchomp": 1,
+      "Scrafty-Mega": 1,
+      "Whimsicott": 1
+    },
+    "Rillaboom+Volcarona": {
+      "Milotic": 1,
+      "Baxcalibur": 1,
+      "Incineroar": 1,
+      "Raichu": 1
+    },
+    "Baxcalibur+Blaziken": {
+      "Farigiraf": 1,
+      "Politoed": 1
+    },
+    "Excadrill+Staraptor": {
+      "Sinistcha": 2,
+      "Gholdengo": 2
+    },
+    "Incineroar+Milotic": {
+      "Rillaboom": 3,
+      "Volcarona": 1,
+      "Raichu": 1,
+      "Raichu-Mega-Y": 1
+    },
+    "Hippowdon+Incineroar": {
+      "Sneasler": 1,
+      "Gengar": 1
+    },
+    "Salamence+Scovillain": {
+      "Rotom-Wash": 1,
+      "Sneasler": 1,
+      "Scovillain-Mega": 1
+    },
+    "Incineroar+Tsareena": {
+      "Floette-Eternal": 1,
+      "Basculegion": 1
+    },
+    "Gengar+Pawmot": {
+      "Primarina": 1,
+      "Gengar-Mega": 1,
+      "Rillaboom": 1
+    },
+    "Rotom-Wash+Sneasler": {
+      "Scovillain": 1,
+      "Dragapult": 1
+    },
+    "Farigiraf+Golisopod": {},
+    "Milotic+Sneasler": {
+      "Excadrill": 1,
+      "Tyranitar": 1
+    },
+    "Milotic+Staraptor": {
+      "Rillaboom": 3,
+      "Gholdengo": 6,
+      "Ceruledge": 3,
+      "Tyranitar": 1
+    },
+    "Froslass+Garchomp": {
+      "Sneasler": 2,
+      "Kingambit": 1
+    },
+    "Archaludon+Meowstic": {
+      "Indeedee-F": 1,
+      "Gardevoir": 3,
+      "Armarouge": 1
+    },
+    "Rotom-Wash+Salamence": {
+      "Sneasler": 1,
+      "Scovillain": 1
+    },
+    "Goodra-Hisui+Ninetales-Alola": {
+      "Kingambit": 6,
+      "Salamence": 5,
+      "Salamence-Mega": 2
+    },
+    "Kingambit+Ninetales-Alola": {
+      "Goodra-Hisui": 1,
+      "Salamence": 1
+    },
+    "Kingambit+Rotom-Wash": {
+      "Salamence": 1,
+      "Scovillain": 1
+    },
+    "Charizard+Farigiraf": {
+      "Archaludon": 1,
+      "Politoed": 1,
+      "Charizard-Mega-Y": 1,
+      "Kingambit": 1
+    },
+    "Aegislash+Scrafty": {
+      "Garchomp": 1,
+      "Charizard": 1
+    },
+    "Kommo-o+Lycanroc": {
+      "Pyroar": 1,
+      "Whimsicott": 1,
+      "Pyroar-Mega": 1
+    },
+    "Glimmora+Rillaboom": {
+      "Kommo-o": 1,
+      "Kingambit": 1
+    },
+    "Basculegion+Kingambit": {
+      "Sneasler": 2,
+      "Salamence": 2,
+      "Floette-Eternal": 2,
+      "Floette-Mega": 1
+    },
+    "Archaludon+Gengar": {
+      "Pelipper": 2,
+      "Blastoise": 1,
+      "Indeedee-F": 1,
+      "Gengar-Mega": 1
+    },
+    "Incineroar+Kommo-o": {
+      "Rillaboom": 2,
+      "Indeedee-F": 2
+    },
+    "Goodra-Hisui+Salamence": {
+      "Kingambit": 1
+    },
+    "Kingambit+Scovillain": {
+      "Sneasler": 1,
+      "Rotom-Wash": 1
+    },
+    "Golisopod+Sneasler": {
+      "Archaludon": 2,
+      "Basculegion-F": 2,
+      "Golisopod-Mega": 2,
+      "Garchomp": 1,
+      "Pelipper": 3,
+      "Basculegion": 1
+    },
+    "Aegislash+Glimmora": {
+      "Charizard": 1,
+      "Whimsicott": 1
+    },
+    "Annihilape+Baxcalibur": {
+      "Incineroar": 1,
+      "Ninetales-Alola": 1,
+      "Baxcalibur-Mega": 1
+    },
+    "Charizard+Venusaur": {
+      "Archaludon": 2,
+      "Pelipper": 2,
+      "Charizard-Mega-Y": 1
+    },
+    "Indeedee-F+Scovillain": {
+      "Gholdengo": 1,
+      "Kommo-o": 1
+    },
+    "Farigiraf+Mamoswine": {
+      "Golisopod": 1,
+      "Hydreigon": 1
+    },
+    "Gengar+Hippowdon": {
+      "Kingambit": 1,
+      "Incineroar": 1
+    },
+    "Clefable+Excadrill": {
+      "Tyranitar": 1,
+      "Sneasler": 1
+    },
+    "Indeedee-F+Kingambit": {
+      "Staraptor": 1,
+      "Basculegion": 1
+    },
+    "Gengar+Scrafty": {
+      "Incineroar": 1,
+      "Rillaboom": 1,
+      "Gengar-Mega": 1
+    },
+    "Aerodactyl+Sneasler": {
+      "Armarouge": 1,
+      "Indeedee": 1
+    },
+    "Basculegion+Gholdengo": {
+      "Whimsicott": 1,
+      "Staraptor": 1
+    },
+    "Charizard+Kingambit": {
+      "Sneasler": 1,
+      "Basculegion": 1,
+      "Garchomp": 1,
+      "Sylveon": 1
+    },
+    "Dragonite+Gengar": {
+      "Snorlax": 1,
+      "Incineroar": 1,
+      "Gengar-Mega": 1
+    },
+    "Farigiraf+Kingambit": {
+      "Torkoal": 1,
+      "Incineroar": 1
+    },
+    "Garchomp+Weavile": {
+      "Annihilape": 1,
+      "Charizard": 1,
+      "Charizard-Mega-Y": 1
+    },
+    "Excadrill+Sinistcha": {
+      "Tyranitar": 1,
+      "Gholdengo": 1,
+      "Tyranitar-Mega": 1
+    },
+    "Delphox+Sneasler": {
+      "Dragonite": 4,
+      "Basculegion": 5,
+      "Indeedee": 1,
+      "Meowscarada": 1,
+      "Delphox-Mega": 2,
+      "Garchomp": 2
+    },
+    "Metagross+Milotic": {
+      "Incineroar": 1,
+      "Ninetales-Alola": 1
+    },
+    "Pelipper+Sneasler": {
+      "Basculegion-F": 2,
+      "Golisopod": 2,
+      "Floette-Eternal": 1,
+      "Basculegion": 4,
+      "Dragonite": 1,
+      "Archaludon": 2
+    },
+    "Basculegion+Incineroar": {
+      "Floette-Eternal": 3,
+      "Sneasler": 1,
+      "Kingambit": 1,
+      "Rillaboom": 1,
+      "Floette-Mega": 1
+    },
+    "Kingambit+Primarina": {
+      "Sneasler": 1,
+      "Gholdengo": 1,
+      "Salamence": 1
+    },
+    "Primarina+Raichu": {
+      "Incineroar": 1,
+      "Rillaboom": 1,
+      "Raichu-Mega-Y": 1
+    },
+    "Rillaboom+Salamence": {
+      "Basculegion": 8,
+      "Sneasler": 8,
+      "Salamence-Mega": 2
+    },
+    "Camerupt+Farigiraf": {
+      "Incineroar": 1,
+      "Sylveon": 1
+    },
+    "Armarouge+Raichu": {
+      "Indeedee-F": 2,
+      "Sneasler": 2
+    },
+    "Garchomp+Heliolisk": {
+      "Indeedee-F": 1,
+      "Charizard": 1
+    },
+    "Excadrill+Gholdengo": {
+      "Salamence": 10,
+      "Tyranitar": 10,
+      "Tyranitar-Mega": 1
+    },
+    "Gengar+Snorlax": {
+      "Rillaboom": 2,
+      "Incineroar": 3,
+      "Gengar-Mega": 2
+    },
+    "Indeedee-F+Sneasler": {
+      "Basculegion": 1,
+      "Gardevoir": 2,
+      "Armarouge": 4,
+      "Floette-Eternal": 2,
+      "Salamence": 1,
+      "Hatterene": 1
+    },
+    "Dragonite+Pelipper": {
+      "Archaludon": 1,
+      "Basculegion": 1
+    },
+    "Garchomp+Pelipper": {
+      "Archaludon": 6,
+      "Charizard": 5,
+      "Metagross": 1
+    },
+    "Annihilape+Weavile": {},
+    "Rillaboom+Snorlax": {
+      "Gengar": 1,
+      "Gengar-Mega": 1,
+      "Incineroar": 1
+    },
+    "Baxcalibur+Incineroar": {
+      "Volcarona": 2,
+      "Rillaboom": 2,
+      "Baxcalibur-Mega": 1
+    },
+    "Charizard+Heliolisk": {
+      "Sneasler": 1,
+      "Indeedee-F": 1
+    },
+    "Incineroar+Volcarona": {},
+    "Banette+Sneasler": {},
+    "Golisopod+Grimmsnarl": {
+      "Archaludon": 1,
+      "Pelipper": 1
+    },
+    "Delphox+Floette-Eternal": {
+      "Garchomp": 2,
+      "Delphox-Mega": 1,
+      "Incineroar": 2
+    },
+    "Raichu+Volcarona": {
+      "Incineroar": 3,
+      "Rillaboom": 2,
+      "Baxcalibur": 1,
+      "Raichu-Mega-Y": 2
+    },
+    "Raichu+Rillaboom": {
+      "Incineroar": 1,
+      "Volcarona": 1,
+      "Basculegion": 1,
+      "Raichu-Mega-Y": 1
+    },
+    "Espathra+Indeedee": {
+      "Staraptor": 2,
+      "Garchomp": 1
+    },
+    "Kingambit+Rillaboom": {
+      "Sneasler": 1,
+      "Salamence": 1
+    },
+    "Delphox+Dragonite": {
+      "Basculegion": 1,
+      "Sneasler": 1,
+      "Delphox-Mega": 1
+    },
+    "Kleavor+Whimsicott": {},
+    "Basculegion+Froslass": {
+      "Sneasler": 2,
+      "Kingambit": 1,
+      "Rillaboom": 1
+    },
+    "Gholdengo+Salamence": {
+      "Rillaboom": 1,
+      "Milotic": 1
+    },
+    "Froslass+Rillaboom": {
+      "Archaludon": 1,
+      "Garchomp": 1,
+      "Froslass-Mega": 1
+    },
+    "Grimmsnarl+Maushold-Four": {
+      "Archaludon": 1,
+      "Pelipper": 1
+    },
+    "Delphox+Whimsicott": {
+      "Basculegion": 1,
+      "Pelipper": 1,
+      "Glimmora": 1,
+      "Kingambit": 1
+    },
+    "Delphox+Garchomp": {
+      "Sneasler": 1,
+      "Dragonite": 1
+    },
+    "Basculegion-F+Sneasler": {
+      "Pelipper": 1,
+      "Golisopod": 1
+    },
+    "Glimmora+Talonflame": {
+      "Rillaboom": 1,
+      "Incineroar": 1
+    },
+    "Basculegion+Volcarona": {
+      "Floette-Eternal": 1,
+      "Incineroar": 1,
+      "Floette-Mega": 1
+    },
+    "Hydreigon+Sneasler": {},
+    "Basculegion-F+Kingambit": {
+      "Meganium": 1,
+      "Pelipper": 1
+    },
+    "Basculegion-F+Raichu": {
+      "Archaludon": 2,
+      "Pelipper": 1,
+      "Raichu-Mega-X": 2,
+      "Sneasler": 1,
+      "Golisopod": 1
+    },
+    "Grimmsnarl+Scovillain": {
+      "Pelipper": 1,
+      "Archaludon": 1
+    },
+    "Sneasler+Sylveon": {
+      "Incineroar": 1,
+      "Dragonite": 1
+    },
+    "Froslass+Incineroar": {
+      "Basculegion": 1,
+      "Glimmora": 1
+    },
+    "Aerodactyl+Charizard": {
+      "Kingambit": 2,
+      "Sylveon": 1,
+      "Farigiraf": 1
+    },
+    "Indeedee-F+Starmie": {
+      "Archaludon": 3,
+      "Sneasler": 2,
+      "Starmie-Mega": 2,
+      "Pelipper": 2
+    },
+    "Gengar+Vivillon-Pokeball": {
+      "Incineroar": 1,
+      "Greninja": 1
+    },
+    "Armarouge+Sneasler": {
+      "Floette-Eternal": 1,
+      "Indeedee-F": 1
+    },
+    "Floette-Eternal+Garchomp": {
+      "Kingambit": 1,
+      "Delphox": 1,
+      "Floette-Mega": 1
+    },
+    "Blastoise+Indeedee-F": {
+      "Incineroar": 1,
+      "Sneasler": 1
+    },
+    "Pelipper+Starmie": {
+      "Indeedee-F": 2,
+      "Sneasler": 1,
+      "Starmie-Mega": 2,
+      "Archaludon": 1
+    },
+    "Gengar+Indeedee-F": {},
+    "Delphox+Rillaboom": {
+      "Sneasler": 1,
+      "Dragonite": 1,
+      "Delphox-Mega": 1
+    },
+    "Espathra+Politoed": {
+      "Raichu": 1,
+      "Archaludon": 1
+    },
+    "Farigiraf+Floette-Eternal": {
+      "Torkoal": 1,
+      "Typhlosion-Hisui": 1
+    },
+    "Corviknight+Indeedee": {
+      "Venusaur": 1,
+      "Excadrill": 1,
+      "Tyranitar": 1
+    },
+    "Gengar+Sneasler": {
+      "Kingambit": 1,
+      "Rillaboom": 2,
+      "Incineroar": 1,
+      "Gengar-Mega": 1
+    },
+    "Basculegion+Talonflame": {
+      "Glimmora": 1
+    },
+    "Annihilape+Dragapult": {
+      "Rillaboom": 1
+    },
+    "Archaludon+Politoed": {
+      "Swampert": 1,
+      "Rillaboom": 1
+    },
+    "Floette-Eternal+Kingambit": {
+      "Delphox": 1,
+      "Incineroar": 1,
+      "Floette-Mega": 1,
+      "Sneasler": 1,
+      "Salamence": 1
+    },
+    "Froslass+Glimmora": {
+      "Basculegion": 1,
+      "Incineroar": 1
+    },
+    "Metagross+Pelipper": {
+      "Garchomp": 1,
+      "Archaludon": 1
+    },
+    "Blastoise+Rillaboom": {
+      "Incineroar": 1,
+      "Blastoise-Mega": 1,
+      "Indeedee-F": 1
+    },
+    "Swampert+Volcarona": {
+      "Baxcalibur": 1,
+      "Rillaboom": 1,
+      "Baxcalibur-Mega": 1
+    },
+    "Incineroar+Kingambit": {
+      "Delphox": 1,
+      "Garchomp": 1
+    },
+    "Gengar+Kingambit": {
+      "Rillaboom": 1,
+      "Sneasler": 1
+    },
+    "Basculegion+Floette-Eternal": {
+      "Pelipper": 1,
+      "Sneasler": 1,
+      "Salamence": 1,
+      "Kingambit": 1,
+      "Floette-Mega": 1
+    },
+    "Ceruledge+Dragonite": {},
+    "Gardevoir+Indeedee-F": {
+      "Sneasler": 3,
+      "Ceruledge": 1,
+      "Incineroar": 2,
+      "Gardevoir-Mega": 1
+    },
+    "Raichu+Sylveon": {
+      "Rillaboom": 1,
+      "Incineroar": 1
+    },
+    "Archaludon+Sneasler": {
+      "Pelipper": 1,
+      "Golisopod": 1
+    },
+    "Pelipper+Salamence": {
+      "Golisopod": 1,
+      "Sneasler": 1
+    },
+    "Gardevoir+Sneasler": {
+      "Indeedee-F": 1,
+      "Armarouge": 1
+    },
+    "Dragonite+Rillaboom": {
+      "Basculegion": 1,
+      "Sneasler": 1
+    },
+    "Abomasnow+Armarouge": {
+      "Indeedee-F": 1
+    },
+    "Gholdengo+Meowstic-F": {
+      "Blaziken": 1,
+      "Indeedee-F": 1,
+      "Meowstic-F-Mega": 1
+    },
+    "Milotic+Volcarona": {
+      "Rillaboom": 1,
+      "Raichu": 1
+    },
+    "Metagross+Politoed": {
+      "Indeedee": 1,
+      "Gallade": 1,
+      "Metagross-Mega": 1
+    },
+    "Farigiraf+Indeedee-F": {
+      "Camerupt": 1,
+      "Incineroar": 1
+    },
+    "Grimmsnarl+Metagross": {
+      "Pelipper": 1,
+      "Archaludon": 1
+    },
+    "Farigiraf+Talonflame": {
+      "Annihilape": 1
+    },
+    "Grimmsnarl+Incineroar": {
+      "Urshifu-Rapid-Strike": 1,
+      "Ogerpon-Hearthflame": 1
+    },
+    "Magmar+Terapagos": {
+      "Comfey": 1
+    },
+    "Kyogre+Tornadus": {
+      "Incineroar": 1,
+      "Urshifu": 1
+    },
+    "Annihilape+Roaring Moon": {
+      "Calyrex-Shadow": 2,
+      "Indeedee-F": 2
+    },
+    "Calyrex-Shadow+Iron Valiant": {
+      "Whimsicott": 1
+    },
+    "Amoonguss+Annihilape": {},
+    "Amoonguss+Incineroar": {
+      "Calyrex-Ice": 1,
+      "Urshifu-Rapid-Strike": 1
+    },
+    "Dondozo+Weezing": {
+      "Tatsugiri-Droopy": 1,
+      "Calyrex-Shadow": 1
+    },
+    "Landorus+Roaring Moon": {
+      "Amoonguss": 1,
+      "Calyrex-Shadow": 1
+    },
+    "Kyogre+Whimsicott": {
+      "Archaludon": 1,
+      "Cresselia": 1
+    },
+    "Chandelure+Ursaluna": {},
+    "Annihilape+Landorus": {
+      "Indeedee-F": 1,
+      "Calyrex-Shadow": 1
+    },
+    "Calyrex-Ice+Smeargle": {},
+    "Incineroar+Ogerpon-Cornerstone": {
+      "Miraidon": 1,
+      "Ursaluna-Bloodmoon": 1
+    },
+    "Annihilape+Solosis": {
+      "Indeedee-F": 1,
+      "Calyrex-Ice": 1
+    },
+    "Amoonguss+Grimmsnarl": {
+      "Rillaboom": 1,
+      "Kyogre": 1
+    },
+    "Hariyama+Solosis": {
+      "Indeedee-F": 1,
+      "Calyrex-Ice": 1
+    },
+    "Rillaboom+Terapagos": {
+      "Comfey": 1,
+      "Sinistcha": 1
+    },
+    "Amoonguss+Roaring Moon": {
+      "Calyrex-Shadow": 1,
+      "Indeedee-F": 1
+    },
+    "Flutter Mane+Tornadus": {
+      "Kyogre": 1,
+      "Urshifu-Rapid-Strike": 1
+    },
+    "Calyrex-Shadow+Farigiraf": {
+      "Raging Bolt": 1,
+      "Urshifu-Rapid-Strike": 1
+    },
+    "Rillaboom+Weezing-Galar": {
+      "Dondozo": 1,
+      "Tatsugiri-Droopy": 1
+    },
+    "Rillaboom+Urshifu-Rapid-Strike": {
+      "Dondozo": 1,
+      "Tatsugiri": 1
+    },
+    "Indeedee-F+Ursaluna-Bloodmoon": {
+      "Ditto": 1,
+      "Terapagos": 1
+    },
+    "Annihilape+Greninja": {
+      "Archaludon": 1,
+      "Pelipper": 1
+    },
+    "Dragonite+Ursaluna-Bloodmoon": {
+      "Gholdengo": 1,
+      "Archaludon": 1
+    },
+    "Archaludon+Dragonite": {
+      "Gholdengo": 1,
+      "Ursaluna-Bloodmoon": 1
+    },
+    "Archaludon+Greninja": {
+      "Pelipper": 1
+    },
+    "Gholdengo+Maushold": {
+      "Dragonite": 1,
+      "Ursaluna-Bloodmoon": 1
+    },
+    "Annihilape+Maushold": {
+      "Rillaboom": 1,
+      "Ursaluna-Bloodmoon": 1
+    },
+    "Gholdengo+Ursaluna-Bloodmoon": {
+      "Rillaboom": 1,
+      "Dragonite": 1
+    },
+    "Dragonite+Talonflame": {
+      "Gholdengo": 1,
+      "Glimmora": 1
+    },
+    "Annihilape+Typhlosion-Hisui": {
+      "Indeedee": 1,
+      "Sneasler": 1
+    },
+    "Gholdengo+Rillaboom": {
+      "Ninetales-Alola": 1,
+      "Sneasler": 1
+    },
+    "Lilligant-Hisui+Torkoal": {
+      "Indeedee-F": 1,
+      "Malamar": 1
+    },
+    "Garchomp+Murkrow": {
+      "Gholdengo": 1,
+      "Dondozo": 1
+    },
+    "Electabuzz+Primarina": {
+      "Incineroar": 1,
+      "Dragonite": 1
+    },
+    "Delphox+Indeedee-F": {
+      "Malamar": 1,
+      "Ursaluna": 1
+    },
+    "Arcanine-Hisui+Bronzong": {
+      "Tyranitar": 1,
+      "Dragonite": 1
+    },
+    "Shiftry+Sneasler": {
+      "Ursaluna-Bloodmoon": 1,
+      "Pelipper": 1
+    },
+    "Gholdengo+Glimmora": {
+      "Tatsugiri": 1,
+      "Dondozo": 1
+    },
+    "Incineroar+Orthworm": {
+      "Ursaluna": 1,
+      "Sinistcha": 1
+    },
+    "Annihilape+Basculegion-F": {
+      "Dragonite": 1,
+      "Whimsicott": 1
+    },
+    "Bronzong+Dragonite": {
+      "Sinistcha-Masterpiece": 1,
+      "Arcanine-Hisui": 1
+    },
+    "Talonflame+Ursaluna-Bloodmoon": {
+      "Ninetales-Alola": 1,
+      "Sneasler": 1
+    },
+    "Milotic+Sableye": {
+      "Rillaboom": 1,
+      "Sneasler": 1
+    },
+    "Archaludon+Electabuzz": {
+      "Pelipper": 1,
+      "Basculegion": 1
+    },
+    "Basculegion+Dragonite": {
+      "Archaludon": 1,
+      "Sneasler": 1
+    },
+    "Cramorant+Gastrodon": {
+      "Decidueye-Hisui": 1,
+      "Maushold": 1
+    }
+  },
+  "speciesMoveCounts": {
+    "Sneasler": {
+      "fakeout": 284,
+      "protect": 276,
+      "direclaw": 491,
+      "gunkshot": 51,
+      "closecombat": 428,
+      "quickguard": 13,
+      "feint": 4,
+      "rockslide": 121,
+      "swordsdance": 1,
+      "rocktomb": 11,
+      "poisonjab": 2,
+      "throatchop": 14,
+      "coaching": 1
+    },
+    "Floette-Eternal": {
+      "moonblast": 447,
+      "protect": 277,
+      "calmmind": 219,
+      "drainingkiss": 180,
+      "dazzlinggleam": 111,
+      "lightofruin": 3
+    },
+    "Kingambit": {
+      "ironhead": 102,
+      "suckerpunch": 203,
+      "protect": 145,
+      "kowtowcleave": 233,
+      "swordsdance": 18,
+      "lowkick": 10
+    },
+    "Whimsicott": {
+      "encore": 103,
+      "tailwind": 138,
+      "moonblast": 221,
+      "energyball": 4,
+      "protect": 54,
+      "charm": 4,
+      "sunnyday": 3,
+      "tickle": 2,
+      "helpinghand": 2,
+      "lightscreen": 1
+    },
+    "Basculegion": {
+      "aquajet": 333,
+      "protect": 239,
+      "lastrespects": 433,
+      "liquidation": 111,
+      "wavecrash": 136,
+      "flipturn": 16
+    },
+    "Salamence": {
+      "hypervoice": 446,
+      "tailwind": 162,
+      "protect": 220,
+      "dracometeor": 106,
+      "flamethrower": 20,
+      "doubleedge": 5,
+      "outrage": 4,
+      "bodyslam": 4,
+      "dragondance": 2
+    },
+    "Basculegion-F": {
+      "protect": 25,
+      "muddywater": 41,
+      "icebeam": 28,
+      "shadowball": 19,
+      "icywind": 1
+    },
+    "Pelipper": {
+      "hurricane": 78,
+      "wideguard": 28,
+      "weatherball": 72,
+      "helpinghand": 8,
+      "muddywater": 8,
+      "protect": 20,
+      "tailwind": 28,
+      "icebeam": 2
+    },
+    "Incineroar": {
+      "fakeout": 373,
+      "flareblitz": 331,
+      "partingshot": 255,
+      "throatchop": 19,
+      "darkestlariat": 19,
+      "protect": 16,
+      "helpinghand": 3,
+      "willowisp": 1,
+      "taunt": 8,
+      "struggle": 1,
+      "knockoff": 5
+    },
+    "Golisopod": {
+      "suckerpunch": 75,
+      "leechlife": 48,
+      "protect": 51,
+      "ironhead": 50,
+      "bulkup": 2,
+      "swordsdance": 4,
+      "drillrun": 3,
+      "liquidation": 2
+    },
+    "Archaludon": {
+      "electroshot": 203,
+      "protect": 116,
+      "aurasphere": 8,
+      "steelbeam": 16,
+      "snarl": 17,
+      "dragonpulse": 75,
+      "flashcannon": 27,
+      "dracometeor": 17,
+      "bodypress": 4
+    },
+    "Garchomp": {
+      "dracometeor": 3,
+      "earthquake": 72,
+      "stompingtantrum": 30,
+      "rockslide": 34,
+      "protect": 17,
+      "dragonclaw": 33,
+      "stealthrock": 2,
+      "powergem": 3,
+      "dragonpulse": 2,
+      "earthpower": 4,
+      "dragontail": 2
+    },
+    "Sylveon": {
+      "hypervoice": 12,
+      "yawn": 1,
+      "detect": 6,
+      "moonblast": 3,
+      "calmmind": 3,
+      "hyperbeam": 4,
+      "protect": 1
+    },
+    "Farigiraf": {
+      "psychic": 51,
+      "helpinghand": 12,
+      "hypervoice": 30,
+      "trickroom": 40,
+      "thunderbolt": 24,
+      "protect": 10,
+      "twinbeam": 2,
+      "psychicnoise": 9,
+      "expandingforce": 4,
+      "imprison": 1
+    },
+    "Garchomp-Mega-Z": {
+      "dracometeor": 1,
+      "earthpower": 2
+    },
+    "Rillaboom": {
+      "fakeout": 222,
+      "highhorsepower": 110,
+      "grassyglide": 236,
+      "woodhammer": 129,
+      "protect": 7,
+      "uturn": 29,
+      "struggle": 1,
+      "drumbeating": 1,
+      "knockoff": 2
+    },
+    "Salamence-Mega": {
+      "hypervoice": 56,
+      "dracometeor": 14,
+      "tailwind": 9,
+      "protect": 34,
+      "doubleedge": 1,
+      "flamethrower": 2,
+      "fireblast": 1
+    },
+    "Kommo-o": {
+      "protect": 13,
+      "aurasphere": 24,
+      "clangingscales": 25,
+      "flamethrower": 3,
+      "clangoroussoul": 6
+    },
+    "Annihilape": {
+      "closecombat": 5,
+      "uturn": 1,
+      "ragefist": 16,
+      "protect": 7,
+      "icepunch": 2,
+      "drainpunch": 20,
+      "rocktomb": 3,
+      "shadowclaw": 1,
+      "phantomforce": 2,
+      "stormthrow": 1,
+      "bulkup": 4,
+      "finalgambit": 2
+    },
+    "Indeedee-F": {
+      "terrainpulse": 16,
+      "helpinghand": 44,
+      "protect": 22,
+      "followme": 64,
+      "trickroom": 9,
+      "psychic": 34,
+      "mysticalfire": 1
+    },
+    "Slowbro": {
+      "psychic": 3,
+      "trickroom": 2,
+      "scald": 1
+    },
+    "Pyroar": {
+      "yawn": 9,
+      "protect": 14,
+      "heatwave": 44,
+      "overheat": 19
+    },
+    "Tyranitar": {
+      "knockoff": 34,
+      "protect": 28,
+      "icepunch": 13,
+      "rockslide": 41,
+      "dragondance": 2,
+      "lowkick": 2,
+      "crunch": 2
+    },
+    "Drampa": {
+      "earthpower": 5
+    },
+    "Gholdengo": {
+      "shadowball": 35,
+      "nastyplot": 30,
+      "makeitrain": 73,
+      "protect": 48,
+      "powergem": 2,
+      "trick": 1
+    },
+    "Staraptor": {
+      "closecombat": 35,
+      "bravebird": 40,
+      "protect": 17,
+      "roost": 2,
+      "tailwind": 16
+    },
+    "Blastoise": {
+      "fakeout": 2,
+      "darkpulse": 3,
+      "aurasphere": 4,
+      "waterspout": 7,
+      "shellsmash": 1,
+      "protect": 2
+    },
+    "Gengar": {
+      "trickroom": 3,
+      "sludgebomb": 9,
+      "protect": 26,
+      "shadowball": 8,
+      "perishsong": 11,
+      "icywind": 1,
+      "substitute": 2
+    },
+    "Dragonite": {
+      "dragonpulse": 96,
+      "tailwind": 28,
+      "protect": 67,
+      "heatwave": 30,
+      "lowkick": 2,
+      "hurricane": 5,
+      "flamethrower": 4,
+      "scaleshot": 8,
+      "extremespeed": 3,
+      "earthquake": 2,
+      "icespinner": 4,
+      "outrage": 3,
+      "stompingtantrum": 1
+    },
+    "Raichu": {
+      "protect": 29,
+      "zapcannon": 53,
+      "fakeout": 14,
+      "focusblast": 20,
+      "nuzzle": 1,
+      "volttackle": 6,
+      "feint": 2,
+      "encore": 2,
+      "thunderbolt": 2,
+      "voltswitch": 1,
+      "lightscreen": 1
+    },
+    "Grimmsnarl": {
+      "spiritbreak": 17,
+      "partingshot": 28,
+      "lightscreen": 31,
+      "reflect": 26,
+      "taunt": 1,
+      "thunderwave": 3
+    },
+    "Sinistcha": {
+      "ragepowder": 6,
+      "protect": 5,
+      "lifedew": 3,
+      "trickroom": 3,
+      "strengthsap": 4,
+      "matchagotcha": 3,
+      "shadowball": 2
+    },
+    "Raichu-Mega-Y": {
+      "zapcannon": 13,
+      "fakeout": 5,
+      "focusblast": 3,
+      "protect": 2
+    },
+    "Golisopod-Mega": {
+      "protect": 11,
+      "suckerpunch": 14,
+      "ironhead": 2,
+      "leechlife": 5
+    },
+    "Delphox": {
+      "protect": 39,
+      "psychic": 48,
+      "encore": 8,
+      "heatwave": 30,
+      "nastyplot": 9,
+      "psyshock": 3,
+      "expandingforce": 1,
+      "dazzlinggleam": 1
+    },
+    "Froslass": {
+      "shadowball": 27,
+      "protect": 20,
+      "auroraveil": 40,
+      "blizzard": 90
+    },
+    "Charizard-Mega-Y": {
+      "protect": 14,
+      "heatwave": 9,
+      "weatherball": 3,
+      "hurricane": 2,
+      "ancientpower": 1
+    },
+    "Slowbro-Mega": {
+      "psychic": 1,
+      "scald": 2
+    },
+    "Charizard": {
+      "weatherball": 56,
+      "hurricane": 38,
+      "protect": 46,
+      "solarbeam": 6,
+      "heatwave": 74,
+      "ancientpower": 3,
+      "airslash": 1
+    },
+    "Ceruledge": {
+      "swordsdance": 7,
+      "shadowsneak": 11,
+      "protect": 2,
+      "bitterblade": 6,
+      "poltergeist": 1
+    },
+    "Milotic": {
+      "coil": 33,
+      "hypnosis": 25,
+      "icebeam": 11,
+      "scald": 45,
+      "protect": 23,
+      "muddywater": 24,
+      "recover": 10,
+      "icywind": 11,
+      "blizzard": 1,
+      "terablast": 1
+    },
+    "Lycanroc": {
+      "rockslide": 60,
+      "protect": 13,
+      "psychicfangs": 15,
+      "closecombat": 9
+    },
+    "Aerodactyl": {
+      "protect": 2,
+      "dualwingbeat": 6,
+      "tailwind": 3,
+      "rockslide": 4,
+      "wideguard": 1
+    },
+    "Baxcalibur": {
+      "swordsdance": 3,
+      "glaiverush": 11,
+      "iceshard": 5,
+      "protect": 10,
+      "highhorsepower": 1
+    },
+    "Scovillain": {
+      "gigadrain": 12,
+      "ragepowder": 5,
+      "protect": 7,
+      "flamethrower": 1,
+      "leechseed": 2
+    },
+    "Raichu-Mega-X": {
+      "volttackle": 3,
+      "fakeout": 1,
+      "feint": 2
+    },
+    "Rotom-Wash": {
+      "hydropump": 20,
+      "thunderbolt": 11,
+      "painsplit": 3,
+      "protect": 9
+    },
+    "Glimmora": {
+      "earthpower": 8,
+      "spikyshield": 18,
+      "sludgebomb": 17,
+      "powergem": 16,
+      "meteorbeam": 1
+    },
+    "Houndstone": {
+      "lastrespects": 2
+    },
+    "Hippowdon": {
+      "stoneedge": 1,
+      "highhorsepower": 5,
+      "protect": 1,
+      "yawn": 6
+    },
+    "Mawile": {
+      "playrough": 18,
+      "rockslide": 8,
+      "protect": 5,
+      "suckerpunch": 17
+    },
+    "Armarouge": {
+      "wideguard": 10,
+      "expandingforce": 51,
+      "armorcannon": 38,
+      "psyshock": 1,
+      "trickroom": 1,
+      "protect": 6,
+      "endure": 1
+    },
+    "Dragapult": {
+      "willowisp": 1,
+      "protect": 2,
+      "shadowball": 5,
+      "dracometeor": 2,
+      "beatup": 1
+    },
+    "Venusaur": {
+      "sludgebomb": 2,
+      "earthpower": 7,
+      "sleeppowder": 3,
+      "leafstorm": 1
+    },
+    "Indeedee": {
+      "expandingforce": 14,
+      "mysticalfire": 3,
+      "gravity": 2,
+      "protect": 3,
+      "trick": 2
+    },
+    "Metagross": {
+      "ironhead": 7,
+      "psychicfangs": 12,
+      "stompingtantrum": 2,
+      "protect": 1
+    },
+    "Metagross-Mega": {
+      "psychicfangs": 1,
+      "ironhead": 3
+    },
+    "Skarmory": {
+      "bravebird": 1,
+      "rockslide": 1,
+      "ironhead": 1,
+      "protect": 1
+    },
+    "Hatterene": {
+      "protect": 1,
+      "expandingforce": 1,
+      "trickroom": 1,
+      "dazzlinggleam": 1
+    },
+    "Politoed": {
+      "muddywater": 8,
+      "weatherball": 3,
+      "protect": 1,
+      "icebeam": 1
+    },
+    "Overqwil": {
+      "crunch": 3,
+      "protect": 1
+    },
+    "Volcarona": {
+      "strugglebug": 20,
+      "overheat": 8,
+      "protect": 9,
+      "ragepowder": 13,
+      "whirlwind": 1,
+      "quiverdance": 6,
+      "bugbuzz": 3,
+      "heatwave": 6,
+      "gigadrain": 3,
+      "flamethrower": 1
+    },
+    "Arcanine-Hisui": {
+      "flareblitz": 25,
+      "extremespeed": 13,
+      "headsmash": 23,
+      "protect": 11,
+      "rockslide": 2
+    },
+    "Primarina": {
+      "moonblast": 10,
+      "hypervoice": 10,
+      "protect": 6,
+      "calmmind": 3,
+      "haze": 2,
+      "dazzlinggleam": 1
+    },
+    "Floette-Mega": {
+      "protect": 28,
+      "dazzlinggleam": 20,
+      "calmmind": 6,
+      "moonblast": 28,
+      "drainingkiss": 7
+    },
+    "Lycanroc-Dusk": {
+      "closecombat": 2
+    },
+    "Gyarados": {
+      "taunt": 2,
+      "protect": 1,
+      "waterfall": 2
+    },
+    "Blastoise-Mega": {
+      "fakeout": 1
+    },
+    "Glimmora-Mega": {
+      "sludgebomb": 2,
+      "spikyshield": 2
+    },
+    "Persian-Alola": {
+      "partingshot": 3,
+      "fakeout": 1,
+      "screech": 2,
+      "foulplay": 1
+    },
+    "Aegislash": {
+      "ironhead": 1,
+      "wideguard": 2,
+      "poltergeist": 1
+    },
+    "Excadrill": {
+      "rockslide": 19,
+      "protect": 40,
+      "highhorsepower": 21,
+      "ironhead": 44,
+      "swordsdance": 2
+    },
+    "Gengar-Mega": {
+      "protect": 22,
+      "shadowball": 4,
+      "perishsong": 14,
+      "sludgebomb": 2,
+      "icywind": 1
+    },
+    "Staraptor-Mega": {
+      "protect": 2
+    },
+    "Camerupt": {
+      "heatwave": 4,
+      "earthpower": 13,
+      "protect": 3,
+      "ancientpower": 2,
+      "eruption": 2
+    },
+    "Manectric": {
+      "voltswitch": 1
+    },
+    "Torkoal": {
+      "flamethrower": 2,
+      "eruption": 5,
+      "protect": 2,
+      "weatherball": 1,
+      "helpinghand": 1,
+      "earthpower": 2
+    },
+    "Blaziken": {
+      "coaching": 3,
+      "protect": 1,
+      "overheat": 3,
+      "aurasphere": 3,
+      "detect": 1,
+      "closecombat": 2
+    },
+    "Meganium": {
+      "dazzlinggleam": 1,
+      "protect": 1
+    },
+    "Meganium-Mega": {
+      "protect": 1
+    },
+    "Hydreigon": {
+      "snarl": 1,
+      "dracometeor": 3,
+      "flamethrower": 1,
+      "darkpulse": 3
+    },
+    "Scrafty": {
+      "fakeout": 4,
+      "closecombat": 4,
+      "protect": 1,
+      "knockoff": 7,
+      "detect": 1
+    },
+    "Pyroar-Mega": {
+      "heatwave": 4,
+      "overheat": 1,
+      "protect": 2
+    },
+    "Scrafty-Mega": {
+      "fakeout": 1,
+      "closecombat": 1
+    },
+    "Scovillain-Mega": {
+      "gigadrain": 1,
+      "protect": 1
+    },
+    "Froslass-Mega": {
+      "blizzard": 20,
+      "protect": 12,
+      "shadowball": 6
+    },
+    "Tsareena": {
+      "lowkick": 2,
+      "powerwhip": 1
+    },
+    "Pawmot": {
+      "protect": 4,
+      "closecombat": 1
+    },
+    "Meowstic": {
+      "raindance": 3,
+      "lightscreen": 2,
+      "expandingforce": 4,
+      "reflect": 1
+    },
+    "Gardevoir": {
+      "expandingforce": 5,
+      "hypervoice": 10,
+      "protect": 5,
+      "mysticalfire": 1
+    },
+    "Ninetales-Alola": {
+      "auroraveil": 12,
+      "protect": 13,
+      "blizzard": 4,
+      "encore": 1,
+      "freezedry": 1,
+      "terablast": 1,
+      "moonblast": 2
+    },
+    "Goodra-Hisui": {
+      "heavyslam": 14,
+      "protect": 31,
+      "shelter": 8,
+      "bodypress": 7
+    },
+    "Mamoswine": {
+      "highhorsepower": 2
+    },
+    "Clefable": {
+      "moonblast": 1
+    },
+    "Snorlax": {
+      "yawn": 16,
+      "protect": 8,
+      "doubleedge": 3,
+      "fissure": 5
+    },
+    "Weavile": {
+      "tripleaxel": 3,
+      "lowkick": 1,
+      "knockoff": 1
+    },
+    "Tyranitar-Mega": {
+      "rockslide": 4
+    },
+    "Delphox-Mega": {
+      "nastyplot": 2,
+      "heatwave": 4,
+      "protect": 8,
+      "psychic": 3,
+      "substitute": 2,
+      "psyshock": 1,
+      "encore": 1
+    },
+    "Heliolisk": {
+      "shedtail": 1,
+      "hypervoice": 5
+    },
+    "Banette": {
+      "swagger": 2,
+      "encore": 1,
+      "poltergeist": 1
+    },
+    "Dragonite-Mega": {
+      "dragonpulse": 7,
+      "protect": 2
+    },
+    "Meowscarada": {
+      "flowertrick": 1
+    },
+    "Espathra": {
+      "protect": 4,
+      "hypnosis": 2,
+      "featherdance": 1,
+      "luminacrash": 6,
+      "calmmind": 2,
+      "batonpass": 1
+    },
+    "Kleavor": {
+      "stoneaxe": 2,
+      "aerialace": 1
+    },
+    "Mawile-Mega": {
+      "rockslide": 1
+    },
+    "Maushold-Four": {
+      "protect": 1,
+      "populationbomb": 1
+    },
+    "Baxcalibur-Mega": {
+      "protect": 3,
+      "iceshard": 2,
+      "glaiverush": 4
+    },
+    "Talonflame": {
+      "protect": 1,
+      "acrobatics": 1,
+      "tailwind": 4,
+      "flareblitz": 1,
+      "bravebird": 1
+    },
+    "Starmie": {
+      "expandingforce": 5,
+      "protect": 5,
+      "liquidation": 5,
+      "icebeam": 2
+    },
+    "Vivillon-Pokeball": {
+      "protect": 1
+    },
+    "Greninja": {
+      "surf": 1,
+      "icywind": 4
+    },
+    "Starmie-Mega": {
+      "protect": 2,
+      "liquidation": 1,
+      "expandingforce": 2
+    },
+    "Corviknight": {
+      "tailwind": 1,
+      "bulkup": 2,
+      "bravebird": 1
+    },
+    "Sinistcha-Masterpiece": {
+      "ragepowder": 3,
+      "shadowball": 1
+    },
+    "Swampert": {
+      "wideguard": 1,
+      "protect": 1
+    },
+    "Abomasnow": {
+      "energyball": 2,
+      "blizzard": 2,
+      "earthpower": 2
+    },
+    "Meowstic-F": {
+      "thunderbolt": 1,
+      "protect": 1
+    },
+    "Meowstic-F-Mega": {
+      "expandingforce": 1
+    },
+    "Gallade": {
+      "sacredsword": 1
+    },
+    "Rotom-Frost": {
+      "voltswitch": 1
+    },
+    "Gardevoir-Mega": {
+      "protect": 1
+    },
+    "Terapagos": {
+      "protect": 5,
+      "calmmind": 3,
+      "terastarstorm": 7
+    },
+    "Magmar": {
+      "followme": 3,
+      "taunt": 1
+    },
+    "Urshifu-Rapid-Strike": {
+      "detect": 2,
+      "surgingstrikes": 6,
+      "closecombat": 2,
+      "uturn": 2
+    },
+    "Comfey": {
+      "taunt": 2,
+      "drainingkiss": 3,
+      "floralhealing": 1
+    },
+    "Ogerpon-Hearthflame": {
+      "ivycudgel": 1
+    },
+    "Kyogre": {
+      "protect": 4,
+      "originpulse": 5,
+      "waterspout": 3,
+      "icebeam": 2,
+      "thunder": 2
+    },
+    "Tornadus": {
+      "tailwind": 4,
+      "bleakwindstorm": 1,
+      "protect": 2,
+      "taunt": 4
+    },
+    "Roaring Moon": {
+      "tailwind": 5,
+      "knockoff": 5,
+      "acrobatics": 3,
+      "protect": 1
+    },
+    "Calyrex-Shadow": {
+      "protect": 7,
+      "expandingforce": 4,
+      "astralbarrage": 6,
+      "nastyplot": 1
+    },
+    "Urshifu": {
+      "wickedblow": 1,
+      "protect": 2
+    },
+    "Amoonguss": {
+      "protect": 4,
+      "spore": 17,
+      "clearsmog": 7,
+      "pollenpuff": 4
+    },
+    "Calyrex-Ice": {
+      "protect": 4,
+      "glaciallance": 8
+    },
+    "Landorus": {
+      "sandsearstorm": 1,
+      "earthpower": 1
+    },
+    "Dondozo": {
+      "waterfall": 1,
+      "earthquake": 7,
+      "orderup": 4,
+      "bodypress": 2,
+      "protect": 5,
+      "wavecrash": 1
+    },
+    "Tatsugiri-Droopy": {
+      "icywind": 1,
+      "helpinghand": 1,
+      "protect": 1
+    },
+    "Cresselia": {
+      "trickroom": 2,
+      "lunarblessing": 1,
+      "psychic": 1
+    },
+    "Ursaluna": {
+      "protect": 2,
+      "facade": 3,
+      "headlongrush": 2,
+      "earthquake": 1
+    },
+    "Chandelure": {
+      "trickroom": 1,
+      "shadowball": 3
+    },
+    "Smeargle": {
+      "spore": 1
+    },
+    "Ogerpon-Cornerstone": {
+      "ivycudgel": 1,
+      "followme": 1
+    },
+    "Solosis": {
+      "trickroom": 3,
+      "endeavor": 3,
+      "expandingforce": 4,
+      "protect": 1
+    },
+    "Miraidon": {
+      "discharge": 2
+    },
+    "Ursaluna-Bloodmoon": {
+      "protect": 7,
+      "hypervoice": 6,
+      "bloodmoon": 7,
+      "vacuumwave": 2,
+      "earthpower": 3
+    },
+    "Hariyama": {
+      "fakeout": 2,
+      "closecombat": 3
+    },
+    "Flutter Mane": {
+      "moonblast": 1
+    },
+    "Raging Bolt": {
+      "thunderbolt": 1,
+      "dragonpulse": 7
+    },
+    "Ditto": {
+      "orderup": 5,
+      "protect": 1,
+      "wavecrash": 2
+    },
+    "Tatsugiri": {
+      "taunt": 1,
+      "dracometeor": 1,
+      "muddywater": 1,
+      "protect": 2
+    },
+    "Maushold": {
+      "followme": 6,
+      "superfang": 2,
+      "beatup": 2
+    },
+    "Typhlosion-Hisui": {
+      "heatwave": 3
+    },
+    "Murkrow": {
+      "quash": 2,
+      "foulplay": 1,
+      "haze": 1
+    },
+    "Lilligant-Hisui": {
+      "icespinner": 2
+    },
+    "Malamar": {
+      "trickroom": 1,
+      "superpower": 3
+    },
+    "Electabuzz": {
+      "protect": 2,
+      "electroweb": 2,
+      "taunt": 2,
+      "followme": 4
+    },
+    "Shiftry": {
+      "knockoff": 2
+    },
+    "Bronzong": {
+      "trickroom": 1,
+      "reflect": 1,
+      "bodypress": 1
+    },
+    "Orthworm": {
+      "shedtail": 1
+    },
+    "Sableye": {
+      "lightscreen": 2,
+      "encore": 3,
+      "disable": 3,
+      "reflect": 1
+    },
+    "Cramorant": {
+      "surf": 1,
+      "tailwind": 1
+    },
+    "Gastrodon": {
+      "icebeam": 1,
+      "earthpower": 6
+    },
+    "Decidueye-Hisui": {
+      "triplearrows": 2
+    }
+  }
+}

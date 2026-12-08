@@ -1,0 +1,844 @@
+{
+  "p1": [
+    {
+      "name": "Gholdengo",
+      "species": "Gholdengo",
+      "types": [
+        "Steel",
+        "Ghost"
+      ],
+      "item": "Life Orb",
+      "ability": "Good as Gold",
+      "nature": "Modest",
+      "plusStat": "spa",
+      "minusStat": "atk",
+      "totalSP": 66,
+      "sp": {
+        "hp": 27,
+        "atk": 0,
+        "def": 0,
+        "spa": 17,
+        "spd": 10,
+        "spe": 12
+      },
+      "stats": {
+        "hp": 189,
+        "atk": 72,
+        "def": 115,
+        "spa": 187,
+        "spd": 121,
+        "spe": 116
+      },
+      "moves": [
+        "Make It Rain",
+        "Shadow Ball",
+        "Nasty Plot",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "Make It Rain",
+          "type": "Steel",
+          "category": "Special",
+          "basePower": 120,
+          "accuracy": 95,
+          "priority": 0
+        },
+        {
+          "name": "Shadow Ball",
+          "type": "Ghost",
+          "category": "Special",
+          "basePower": 80,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Nasty Plot",
+          "type": "Dark",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 0
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "name": "Excadrill",
+      "species": "Excadrill",
+      "types": [
+        "Ground",
+        "Steel"
+      ],
+      "item": "Focus Sash",
+      "ability": "Sand Rush",
+      "nature": "Adamant",
+      "plusStat": "atk",
+      "minusStat": "spa",
+      "totalSP": 66,
+      "sp": {
+        "hp": 2,
+        "atk": 32,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 32
+      },
+      "stats": {
+        "hp": 187,
+        "atk": 205,
+        "def": 80,
+        "spa": 63,
+        "spd": 85,
+        "spe": 140
+      },
+      "moves": [
+        "High Horsepower",
+        "Iron Head",
+        "Rock Slide",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "High Horsepower",
+          "type": "Ground",
+          "category": "Physical",
+          "basePower": 95,
+          "accuracy": 95,
+          "priority": 0
+        },
+        {
+          "name": "Iron Head",
+          "type": "Steel",
+          "category": "Physical",
+          "basePower": 80,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Rock Slide",
+          "type": "Rock",
+          "category": "Physical",
+          "basePower": 75,
+          "accuracy": 90,
+          "priority": 0
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "name": "Tyranitar",
+      "species": "Tyranitar",
+      "types": [
+        "Rock",
+        "Dark"
+      ],
+      "item": "Tyranitarite",
+      "ability": "Sand Stream",
+      "nature": "Jolly",
+      "plusStat": "spe",
+      "minusStat": "spa",
+      "totalSP": 66,
+      "sp": {
+        "hp": 14,
+        "atk": 20,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 32
+      },
+      "stats": {
+        "hp": 189,
+        "atk": 174,
+        "def": 130,
+        "spa": 103,
+        "spd": 120,
+        "spe": 124
+      },
+      "moves": [
+        "Rock Slide",
+        "Knock Off",
+        "Low Kick",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "Rock Slide",
+          "type": "Rock",
+          "category": "Physical",
+          "basePower": 75,
+          "accuracy": 90,
+          "priority": 0
+        },
+        {
+          "name": "Knock Off",
+          "type": "Dark",
+          "category": "Physical",
+          "basePower": 65,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Low Kick",
+          "type": "Fighting",
+          "category": "Physical",
+          "basePower": 0,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "name": "Staraptor",
+      "species": "Staraptor",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": "Staraptite",
+      "ability": "Intimidate",
+      "nature": "Jolly",
+      "plusStat": "spe",
+      "minusStat": "spa",
+      "totalSP": 66,
+      "sp": {
+        "hp": 29,
+        "atk": 1,
+        "def": 2,
+        "spa": 0,
+        "spd": 2,
+        "spe": 32
+      },
+      "stats": {
+        "hp": 189,
+        "atk": 141,
+        "def": 92,
+        "spa": 63,
+        "spd": 82,
+        "spe": 167
+      },
+      "moves": [
+        "Brave Bird",
+        "Close Combat",
+        "Tailwind",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "Brave Bird",
+          "type": "Flying",
+          "category": "Physical",
+          "basePower": 120,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Close Combat",
+          "type": "Fighting",
+          "category": "Physical",
+          "basePower": 120,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Tailwind",
+          "type": "Flying",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 0
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "name": "Sinistcha",
+      "species": "Sinistcha",
+      "types": [
+        "Grass",
+        "Ghost"
+      ],
+      "item": "Rocky Helmet",
+      "ability": "Hospitality",
+      "nature": "Bold",
+      "plusStat": "def",
+      "minusStat": "atk",
+      "totalSP": 66,
+      "sp": {
+        "hp": 29,
+        "atk": 0,
+        "def": 14,
+        "spa": 0,
+        "spd": 23,
+        "spe": 0
+      },
+      "stats": {
+        "hp": 175,
+        "atk": 72,
+        "def": 154,
+        "spa": 141,
+        "spd": 123,
+        "spe": 90
+      },
+      "moves": [
+        "Matcha Gotcha",
+        "Strength Sap",
+        "Rage Powder",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "Matcha Gotcha",
+          "type": "Grass",
+          "category": "Special",
+          "basePower": 80,
+          "accuracy": 90,
+          "priority": 0
+        },
+        {
+          "name": "Strength Sap",
+          "type": "Grass",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Rage Powder",
+          "type": "Bug",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 2
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "name": "Milotic",
+      "species": "Milotic",
+      "types": [
+        "Water"
+      ],
+      "item": "Sitrus Berry",
+      "ability": "Competitive",
+      "nature": "Calm",
+      "plusStat": "spd",
+      "minusStat": "atk",
+      "totalSP": 66,
+      "sp": {
+        "hp": 32,
+        "atk": 0,
+        "def": 15,
+        "spa": 10,
+        "spd": 5,
+        "spe": 4
+      },
+      "stats": {
+        "hp": 202,
+        "atk": 72,
+        "def": 114,
+        "spa": 130,
+        "spd": 165,
+        "spe": 105
+      },
+      "moves": [
+        "Scald",
+        "Ice Beam",
+        "Icy Wind",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "Scald",
+          "type": "Water",
+          "category": "Special",
+          "basePower": 80,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Ice Beam",
+          "type": "Ice",
+          "category": "Special",
+          "basePower": 90,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Icy Wind",
+          "type": "Ice",
+          "category": "Special",
+          "basePower": 55,
+          "accuracy": 95,
+          "priority": 0
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    }
+  ],
+  "p2": [
+    {
+      "name": "Salamence-Mega",
+      "species": "Salamence-Mega",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "item": "Salamencite",
+      "ability": "Intimidate",
+      "nature": "Modest",
+      "plusStat": "spa",
+      "minusStat": "atk",
+      "totalSP": 66,
+      "sp": {
+        "hp": 21,
+        "atk": 0,
+        "def": 0,
+        "spa": 20,
+        "spd": 2,
+        "spe": 23
+      },
+      "stats": {
+        "hp": 191,
+        "atk": 148,
+        "def": 150,
+        "spa": 176,
+        "spd": 112,
+        "spe": 163
+      },
+      "moves": [
+        "Draco Meteor",
+        "Hyper Voice",
+        "Flamethrower",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "Draco Meteor",
+          "type": "Dragon",
+          "category": "Special",
+          "basePower": 130,
+          "accuracy": 90,
+          "priority": 0
+        },
+        {
+          "name": "Hyper Voice",
+          "type": "Normal",
+          "category": "Special",
+          "basePower": 90,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Flamethrower",
+          "type": "Fire",
+          "category": "Special",
+          "basePower": 90,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "name": "Kingambit",
+      "species": "Kingambit",
+      "types": [
+        "Dark",
+        "Steel"
+      ],
+      "item": "Chople Berry",
+      "ability": "Defiant",
+      "nature": "Adamant",
+      "plusStat": "atk",
+      "minusStat": "spa",
+      "totalSP": 66,
+      "sp": {
+        "hp": 32,
+        "atk": 25,
+        "def": 3,
+        "spa": 0,
+        "spd": 6,
+        "spe": 0
+      },
+      "stats": {
+        "hp": 207,
+        "atk": 198,
+        "def": 143,
+        "spa": 72,
+        "spd": 111,
+        "spe": 70
+      },
+      "moves": [
+        "Kowtow Cleave",
+        "Sucker Punch",
+        "Iron Head",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "Kowtow Cleave",
+          "type": "Dark",
+          "category": "Physical",
+          "basePower": 85,
+          "accuracy": true,
+          "priority": 0
+        },
+        {
+          "name": "Sucker Punch",
+          "type": "Dark",
+          "category": "Physical",
+          "basePower": 70,
+          "accuracy": 100,
+          "priority": 1
+        },
+        {
+          "name": "Iron Head",
+          "type": "Steel",
+          "category": "Physical",
+          "basePower": 80,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "name": "Basculegion",
+      "species": "Basculegion",
+      "types": [
+        "Water",
+        "Ghost"
+      ],
+      "item": "Colbur Berry",
+      "ability": "Adaptability",
+      "nature": "Adamant",
+      "plusStat": "atk",
+      "minusStat": "spa",
+      "totalSP": 66,
+      "sp": {
+        "hp": 6,
+        "atk": 26,
+        "def": 4,
+        "spa": 0,
+        "spd": 15,
+        "spe": 15
+      },
+      "stats": {
+        "hp": 201,
+        "atk": 173,
+        "def": 89,
+        "spa": 90,
+        "spd": 110,
+        "spe": 113
+      },
+      "moves": [
+        "Wave Crash",
+        "Last Respects",
+        "Aqua Jet",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "Wave Crash",
+          "type": "Water",
+          "category": "Physical",
+          "basePower": 120,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Last Respects",
+          "type": "Ghost",
+          "category": "Physical",
+          "basePower": 50,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Aqua Jet",
+          "type": "Water",
+          "category": "Physical",
+          "basePower": 40,
+          "accuracy": 100,
+          "priority": 1
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "name": "Sneasler",
+      "species": "Sneasler",
+      "types": [
+        "Fighting",
+        "Poison"
+      ],
+      "item": "White Herb",
+      "ability": "Unburden",
+      "nature": "Adamant",
+      "plusStat": "atk",
+      "minusStat": "spa",
+      "totalSP": 66,
+      "sp": {
+        "hp": 10,
+        "atk": 10,
+        "def": 1,
+        "spa": 0,
+        "spd": 15,
+        "spe": 30
+      },
+      "stats": {
+        "hp": 165,
+        "atk": 176,
+        "def": 81,
+        "spa": 54,
+        "spd": 115,
+        "spe": 170
+      },
+      "moves": [
+        "Close Combat",
+        "Dire Claw",
+        "Rock Slide",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "Close Combat",
+          "type": "Fighting",
+          "category": "Physical",
+          "basePower": 120,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Dire Claw",
+          "type": "Poison",
+          "category": "Physical",
+          "basePower": 80,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Rock Slide",
+          "type": "Rock",
+          "category": "Physical",
+          "basePower": 75,
+          "accuracy": 90,
+          "priority": 0
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "name": "Floette-Mega",
+      "species": "Floette-Mega",
+      "types": [
+        "Fairy"
+      ],
+      "item": "Floettite",
+      "ability": "Flower Veil",
+      "nature": "Modest",
+      "plusStat": "spa",
+      "minusStat": "atk",
+      "totalSP": 66,
+      "sp": {
+        "hp": 18,
+        "atk": 0,
+        "def": 22,
+        "spa": 17,
+        "spd": 0,
+        "spe": 9
+      },
+      "stats": {
+        "hp": 167,
+        "atk": 94,
+        "def": 129,
+        "spa": 211,
+        "spd": 168,
+        "spe": 131
+      },
+      "moves": [
+        "Moonblast",
+        "Dazzling Gleam",
+        "Calm Mind",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "Moonblast",
+          "type": "Fairy",
+          "category": "Special",
+          "basePower": 95,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Dazzling Gleam",
+          "type": "Fairy",
+          "category": "Special",
+          "basePower": 80,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Calm Mind",
+          "type": "Psychic",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 0
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "name": "Whimsicott",
+      "species": "Whimsicott",
+      "types": [
+        "Grass",
+        "Fairy"
+      ],
+      "item": "Focus Sash",
+      "ability": "Prankster",
+      "nature": "Timid",
+      "plusStat": "spe",
+      "minusStat": "atk",
+      "totalSP": 66,
+      "sp": {
+        "hp": 0,
+        "atk": 0,
+        "def": 2,
+        "spa": 32,
+        "spd": 0,
+        "spe": 32
+      },
+      "stats": {
+        "hp": 135,
+        "atk": 78,
+        "def": 107,
+        "spa": 129,
+        "spd": 95,
+        "spe": 184
+      },
+      "moves": [
+        "Moonblast",
+        "Tailwind",
+        "Encore",
+        "Protect"
+      ],
+      "movesData": [
+        {
+          "name": "Moonblast",
+          "type": "Fairy",
+          "category": "Special",
+          "basePower": 95,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Tailwind",
+          "type": "Flying",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 0
+        },
+        {
+          "name": "Encore",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": 100,
+          "priority": 0
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "basePower": 0,
+          "accuracy": true,
+          "priority": 4
+        }
+      ]
+    }
+  ]
+}
