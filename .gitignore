@@ -18,3 +18,8 @@ data/logs/*.json
 data/models/candidate_*.json
 data/models/*.tmp
 data/models/*.promote.*
+
+# Internal planning & context notes (local only)
+PLAN.md
+pok_mon_champions_reg_m_c_context.md
+vgc_decision_lab_plan.md
