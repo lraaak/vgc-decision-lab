@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "cd web && npm run dev",
     "start": "cd web && npm run dev",
+    "start:prod": "tsx engine/src/server.ts",
+    "render:build": "if [ ! -d pokemon-showdown ]; then git clone --depth 1 https://github.com/smogon/pokemon-showdown.git && (cd pokemon-showdown && npm install && npm run build); fi && npm install && (cd web && npm install && npm run build)",
     "sim": "tsx engine/src/cli.ts",
     "sim:match": "tsx engine/src/cli.ts --p1 data/teams/team1.txt --p2 data/teams/team2.txt --out data/logs/match.json && cp data/logs/match.json web/public/match.json",
     "sim:leads": "tsx engine/src/leads-cli.ts data/teams/team1.txt data/teams/team2.txt",

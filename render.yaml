@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: vgc-decision-lab
+    runtime: node
+    plan: free
+    buildCommand: npm run render:build
+    startCommand: npm run start:prod
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
